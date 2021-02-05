@@ -10,4 +10,4 @@ Ce programme a été conçu pour une PME qui travaille dans le domaine de constr
 * **Étiquettes**: création, modification, impression, enregistrement et supression,
 * **Suivi de matériel emprunté**: ajout, modification, supression et enregistrement.
 
-Toutes ces fonctions seront accessibles depuis une page d'acceuil contenant les liens vers les fonctions correspondantes.
+Toutes ces fonctions seront accessibles depuis une page d'acceuil contenant les liens vers les fonctions correspondantes. Toutes les pages et résultats du programmes devront avoir la possibilité d'être en français ou néerlandais.
