@@ -10,7 +10,7 @@ Les clients pourront, à l'aide d programme et de sa base de données, être enr
 * **Titre (Mme., Mr., ...)**: obligatoire (Mr. par défaut),
 * **Commentaire**: optionnel.
 
-Ces données pourront être liés et réutilisés dans une facture, un devis ou autre.
+Ces données pourront être liés et réutilisés dans une facture, un devis ou autre fonction du programme.
 
 ### Mobile
 Sur mobile, l'utilisateur aura les mêmes fonctionalités que sur un grand écran. L'interface est susceptible de changer sur un appareil mobile.
