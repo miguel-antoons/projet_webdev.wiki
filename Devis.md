@@ -9,4 +9,10 @@ Le programme est capable de faire des devis identifiés par un numéro unique. L
 * **Fin du document**: Contient une phrase de politesse et une salutation, cette partie reste généralement identique d'une facture à une autre cependant, il doit y avoir la possibilité de la modifier manuellement,
 * **Pied de page**: contient des inforamtions plus spécifiques de la scociété (numéro d'entreprise, numéro de compte,...) ainsi que le numéro de page et le numéro total de pages.
 
-Chaque devis devra **obligatoirement** être lié à un client grâce au numéro unique du client en question. L'utilisateur pourra, en fonction du client et du contrat avec ce dernier, choisir entre 3 catégories de prix pour les articles. 
+Chaque devis devra **obligatoirement** être lié à un client grâce au numéro unique du client en question. L'utilisateur pourra, en fonction du client et du contrat avec ce dernier, choisir entre 3 catégories de prix pour les articles. Lors de la création de devis l'utilisateur devra indiquer l'addressee du chantier où les travaux se dérouleront, cette address figura dans l'introduction de la partie haute de la page. Ensuite, l'utilisateur pourra indiquer un pourcentage ou un montant fixe à rajouter sur tous les articles. Pour l'impression, l'utilisateur aura le coix d'imprimer ou non:
+* Le détail du prix,
+* Le niveau (étage) du batiment,
+* les différentes pièces du batiment.
+
+### Mobile
+Sur mobile, le programme de devis sera disponible. Cepndant, ce dernier aura des fonctions limités. Les fonctions disponibles sur mobile seront: impression, visualisation des devis existants et supression des devis existants. Ces choix sont faits du au limitations que l'écran d'un téléphone mobile présente.
