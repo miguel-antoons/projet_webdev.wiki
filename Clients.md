@@ -1,4 +1,4 @@
-# Clients
+# Enregistrement de clients
 Les clients pourront, à l'aide d programme et de sa base de données, être enregistrés, modifiés et suprimmés selon le souhait de l'utilisateur. Un client est identifié par un numéro unique attribué automatiquement par le programme. Les autres champs à compléter pour un client sont:
 * **Nom, prénom, société**: au moins un devra être completé,
 * **Addresse actuelle, addresse de chantier**: optionnel,
