@@ -1,0 +1,2 @@
+# Paramètrage
+Dans le but de pouvoir modifier les parties statiques du programme (en-tête des factures, conditions générales, ...) une fonction de paramètrage sera créé. Cette fontion permettra à l'utilisateur de modifier ces parties statiques lorsque besoin.
