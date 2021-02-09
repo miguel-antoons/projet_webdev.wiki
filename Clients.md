@@ -14,3 +14,6 @@ Ces données pourront être liés et réutilisés dans une facture, un devis ou 
 
 ### Mobile
 Sur mobile, l'utilisateur aura les mêmes fonctionalités que sur un grand écran. L'interface est susceptible de changer sur un appareil mobile.
+
+### Prototype de la page
+Similaire à celle pour l'ajout d'articles (inputs pour les informations clients et un bouton d'ajout).
