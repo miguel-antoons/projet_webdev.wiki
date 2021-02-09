@@ -14,3 +14,7 @@ Après enregistrement, une facture peut être modifié, imprimé et/ou suprimmé
 
 ### Téléphone
 Sur un appareil mobile, le programme aura des fonctions plus limités: l'utilisateur aura encore la possibilité de avoir un apperçu de la facture, d'imprimer la facture et de suprimmer une facture. En revanche, l'utilisateur ne pourra pas créer ou modifier une facture sur un téléphone.
+
+### Prototype de la page
+Similaire au prototype pour les devis
+[[images/facturation_devis.png]]
