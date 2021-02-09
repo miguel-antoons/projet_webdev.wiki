@@ -5,3 +5,6 @@ Le tableau est composé de plusieurs lignes. L'utilisateur peut ajouter ou supri
 
 ### Mobile
 À cause des limitations du petit écran sur téléphone, cette fonction ne sera pas disponible sur un téléphone mobile.
+
+### Prototype de la page
+[[images/etiquettes.png]]
