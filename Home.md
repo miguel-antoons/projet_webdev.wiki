@@ -14,3 +14,5 @@ Toutes ces fonctions seront accessibles depuis une page d'acceuil contenant les 
 
 # Utilisateurs
 Ce programme est conçu pour être utilisé uniquement pour des employés de la société ayant accès à **l'ensemble des fonctionalités et informations du programme**. De ce fait, une seule clé d'authentification sera disponible et aucune inscription de nouveaux utilisateurs sera disponible. De cette façon, les personnes qui souhaitent avoir accès au programme devront demander à une personne titulaire de la clé d'authentification pour pouvoir y accéder.
+
+![Page d'acceuille](file:///home/miguel/Pictures/home.png)
