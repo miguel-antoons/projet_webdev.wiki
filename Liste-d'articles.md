@@ -7,3 +7,6 @@ Chaque liste aura la possibilité d'être lié à un client. Une liste pourra ê
 
 ### Mobile
 Sur mobile, la fonction création ne sera pas disponible. Les autres fonctions seront disponibles mais verront leur interface graphique différente que sur grand écran.
+
+### Prototype de la page
+[[images/liste_articles.png]]
