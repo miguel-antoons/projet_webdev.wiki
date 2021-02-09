@@ -5,3 +5,6 @@ Tout ces champs doivent être remplis manuellement par l'utilisateur et la liste
 
 ### Mobile
 Cette fonction doit pouvoir la même chose sur mobile que sur grand écran.
+
+### Prototype de la page
+[[images/liste_emprunt.png]]
