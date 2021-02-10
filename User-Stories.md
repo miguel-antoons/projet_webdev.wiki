@@ -29,6 +29,23 @@ En tant qu'utilisateur du programme, j'aimerais créer et imprimer des étiquett
 ![fusibles](https://www.installation-renovation-electrique.com/images/etiquette-tableau-electrique-pictogramme.jpg)
 </details>
 
+<details>
+<summary>2. Création d'étiquette pour des coffrets à fusibles</summary>
+
+En tant qu'utilisateur du programme, j'aimerais pouvoir créer et imprimer des factures dans le but de pouvoir facturer les travaux faits. Ces factures doivent contenir le prix total à facturer, les informations du client.
+
+Le client devra pouvoir créer une facture manuellement ou bien à partir d'un devis créé au paravent. Une facture est imprimé sur une feuille A4 et est composé de plusieurs parties:
+* **Un en-tête**: contient les données de l'entreprise,
+* **La partie haute de la page**: Contient les informations (Adresse, N° de TVA, nom, ...) du client, la date de création de la facture et le numéro de facture,
+* **Le corps de la page**: Contient une descriptions des travaux effectués par l'entreprise ainsi que le montant à payer hors TVA, la date d'échéance de la facture et la date de la finalisation des travaux effectués,
+* **Le bas de la page**: Contient les conditions générales de l'entreprise ainsi que le montant hors TVA, le pourcentage de TVA (0%, 6%, 21%) et le montant total TVA comprise.
+* **Pied de page**: contient les informations pour la transaction bancaire.
+
+
+![exemple facture](https://binaries.templates.cdn.office.net/support/templates/fr-fr/lt02264316_quantized.png)
+
+
+
 # Moyen
 ***
 
