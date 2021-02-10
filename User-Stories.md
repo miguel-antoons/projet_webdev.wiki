@@ -1,6 +1,6 @@
 # Importante
 ***
-
+Formulaire d'ajout et suppression d'articles
 <details>
 En tant qu'utilisateur du programme j'aimerais enregistrer des articles dans la base de données de façon à faciliter l'ajout d'articles dans les devis. Ces articles doivent avoir 3 prix différents et 2 libellés (un FR et un NL)
 
