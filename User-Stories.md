@@ -78,7 +78,7 @@ PRIORITÉ: élevée
 
 
 <details>
-<summary>7. Sauvegarder et modifier des documents existants</summary>
+<summary>8. Sauvegarder et modifier des documents existants</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir sauvegarder des documents et les réutiliser/modifier afin de corriger des erreurs. 
 </details>
 
