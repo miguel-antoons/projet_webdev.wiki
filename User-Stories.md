@@ -115,7 +115,7 @@ En tant qu'utilisateur du programme, j'aimerais pouvoir supprimer des devis afin
 </details>
 
 <details>
-<summary>4. Changement de couleur et de police pour les étiquettes</summary>
+<summary>5. Changement des couleurs et de la police pour les étiquettes</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir changer la couleur et le style de police pour l'écriture sur les étiquettes afin de rendre les étiquettes plus claires.
 </details>
 
