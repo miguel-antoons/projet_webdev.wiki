@@ -30,7 +30,7 @@ En tant qu'utilisateur du programme, j'aimerais créer et imprimer des étiquett
 </details>
 
 <details>
-<summary>2. Création d'étiquette pour des coffrets à fusibles</summary>
+<summary>2. Création de facture</summary>
 
 En tant qu'utilisateur du programme, j'aimerais pouvoir créer et imprimer des factures dans le but de pouvoir facturer les travaux faits. Ces factures doivent contenir le prix total à facturer, les informations du client.
 
