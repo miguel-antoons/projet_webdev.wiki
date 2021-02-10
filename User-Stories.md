@@ -23,8 +23,10 @@ Bouton ajouter et supprimer
 <summary>2. Création d'étiquette pour des coffrets à fusibles</summary>
 En tant qu'utilisateur du programme, j'aimerais créer et imprimer des étiquettes pour des coffrets à fusibles dans le but de rendre cette tâche plus rapide et propre. la taille de ces étiquettes doivent correspondre aux normes imposés par les coffrets à fusibles.
 
+
 ![étiquettes](http://idata.over-blog.com/3/05/95/10/-lectricit-/logiciel_-tiquettes_tableau_-lectrique.jpg)
 
+![fusibles](https://www.installation-renovation-electrique.com/images/etiquette-tableau-electrique-pictogramme.jpg)
 </details>
 
 # Moyen
