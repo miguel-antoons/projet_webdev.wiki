@@ -1,4 +1,4 @@
-# Importante
+# Élevé
 ***
 Formulaire d'ajout et suppression d'articles
 <details>
@@ -17,3 +17,9 @@ Envoie du formulaire contenant les champs:
 Bouton ajouter et supprimer
 
 </details>
+
+# Moyen
+***
+
+# Faible
+***
