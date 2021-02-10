@@ -60,22 +60,62 @@ En tant qu'utilisateur du programme, j'aimerais créer et imprimer des étiquett
 
 
 <details>
-<summary>5. Création d'étiquette pour des coffrets à fusibles</summary>
-En tant qu'utilisateur du programme, j'aimerais créer et imprimer des étiquettes pour des coffrets à fusibles dans le but de rendre cette tâche plus rapide et propre. la taille de ces étiquettes doivent correspondre aux normes imposés par les coffrets à fusibles.
+<summary>5. Modification en-tête, pied de page des documents</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir modifier les parties statiques des différents documents (en-tête, pied de page, introduction, ...) à un seul endroit dans le programme.
+</details>
 
+<details>
+<summary>6. Lier devis et factures</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir lier des devis à des factures pour accélérer la création de factures.
+PRIORITÉ: élevée
+</details>
 
-![étiquettes](http://idata.over-blog.com/3/05/95/10/-lectricit-/logiciel_-tiquettes_tableau_-lectrique.jpg)
-
-![fusibles](https://www.installation-renovation-electrique.com/images/etiquette-tableau-electrique-pictogramme.jpg)
+<details>
+<summary>7. Lister le matériel consommable</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir faire une liste de matériel consommable, utilisée lors d'une installation chez un client dans le but de pouvoir calculer plus facile- et rapidement les prix. Les prix sont souvent recherchés sur le Netstore chez Rexel, mais certains prix sont ajoutés et enregistrés manuellement.
+PRIORITÉ: élevée
 </details>
 
 
-
-
+<details>
+<summary>7. Sauvegarder et modifier des documents existants</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir sauvegarder des documents et les réutiliser/modifier afin de corriger des erreurs. 
+</details>
 
 
 # Moyen
 ***
 
+<details>
+<summary>1. Suivre matériel emprunté (ajout et suppression des matériels)</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir suivre le matériel emprunté (stocké dans une base de données) dans le but de pouvoir récupérer rapidement ce matériel en cas de besoin. 
+</details>
+
 # Faible
 ***
+
+<details>
+<summary>1. sélection des éléments à imprimer</summary>
+En tant qu'utilisateur du programme, j'aimerais, lors de l'impression d'un devis, pouvoir choisir d'imprimer ou non les détails du prix, les titres des étages et des pièces du bâtiment.
+</details>
+
+<details>
+<summary>2. Suppression des factures sauvegardées</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir supprimer des factures afin d'économiser des ressources et garder le programme plus propre.
+</details>
+
+<details>
+<summary>3. Suppression de client de la base de données</summary>
+En tant qu'utilisateur, j'aimerais pouvoir supprimer des clients du programme afin de limiter les ressources.
+</details>
+
+<details>
+<summary>4. Suppression des devis sauvegardées</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir supprimer des devis afin de limiter les ressources nécessaires.
+</details>
+
+<details>
+<summary>4. Changement de couleur et de police pour les étiquettes</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir changer la couleur et le style de police pour l'écriture sur les étiquettes afin de rendre les étiquettes plus claires.
+</details>
+
