@@ -15,6 +15,7 @@ Le client devra pouvoir créer une facture manuellement ou bien à partir d'un d
 
 
 ![exemple facture](https://binaries.templates.cdn.office.net/support/templates/fr-fr/lt02264316_quantized.png)
+</details>
 
 <details>
 <summary>2. Formulaire d'ajout et suppression d'articles</summary>
