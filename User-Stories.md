@@ -109,7 +109,7 @@ Pour ce faire, une page qui listera l'ensemble des documents devra-t-être conç
 ***
 
 <details>
-<summary>1. Suivre matériel emprunté (ajout et suppression des matériels)</summary>
+<summary>1. Suivre matériel emprunté</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir suivre le matériel emprunté (stocké dans une base de données) dans le but de pouvoir récupérer rapidement ce matériel en cas de besoin. 
 
 Cette page contiendra une liste et un petit formulaire:
