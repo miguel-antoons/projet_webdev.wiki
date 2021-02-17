@@ -143,7 +143,7 @@ En tant qu'utilisateur, j'aimerais pouvoir supprimer des clients du programme af
 </details>
 
 <details>
-<summary>5. Changement des couleurs et de la police pour les étiquettes</summary>
+<summary>4. Changement des couleurs et de la police pour les étiquettes</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir changer la couleur et le style de police pour l'écriture sur les étiquettes afin de rendre les étiquettes plus claires.
 
 Pour faire cela, des boutons radio seront ajoutés à la page de créationd/modification d'étiquettes. Ces boutons radio définiront quel couleur l'utilisteur utilise.
