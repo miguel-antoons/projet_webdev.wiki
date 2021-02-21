@@ -13,13 +13,13 @@ Certains d'entre nous ont déjà utilisé MySql et c'est une base de donnée tr�
 # arborescence des fichiers 
 Vu que nous utilisons Flask nous allons utiliser celle qui est conseillée par celui ci
 
-server 
-   static 
-       main.css
-       ...css
-   templates 
-       base.html
-       index.html
-       ...html
+server   
+   static   
+       main.css  
+       ...css  
+   templates   
+       base.html  
+       index.html  
+       ...html  
 # Mise en place du backend 
 À voir  
