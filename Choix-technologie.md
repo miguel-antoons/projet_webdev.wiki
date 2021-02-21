@@ -11,7 +11,6 @@ MySql :
 Certains d'entre nous ont déjà utilisé My Sql
 
 # arborescence des fichiers 
-À voir 
-
+Vu que nous utilisons Flask nous allons utiliser celle qui est conseillée par celui ci
 # Mise en place du backend 
 À voir  
