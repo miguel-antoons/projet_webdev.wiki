@@ -14,12 +14,12 @@ Certains d'entre nous ont déjà utilisé MySql et c'est une base de donnée tr�
 Vu que nous utilisons Flask nous allons utiliser celle qui est conseillée par celui ci
 
 server   
-   &nbsp;static   
-       &nbsp;&nbsp;main.css  
-       &nbsp;&nbsp;...css  
-   &nbsp;templates   
-       &nbsp;&nbsp;base.html  
-       &nbsp;&nbsp;index.html  
-       &nbsp;&nbsp;...html  
+   * static   
+      *  main.css  
+      *  ...css  
+   * templates   
+       * base.html  
+       * index.html  
+       * ...html  
 # Mise en place du backend 
 À voir  
