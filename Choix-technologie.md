@@ -4,11 +4,11 @@ Nous sommes déjà tous à l'aise avec le python et contrairement au php le pyth
 
 # Frontend 
 React : 
-Le react à l'air plus demandé que l'angular dans le monde professionnel. 
+Le react est plus demandé que l'angular dans le monde professionnel. 
 
-# base de données 
+# Base de données 
 MySql : 
-Certains d'entre nous ont déjà utilisé My Sql
+Certains d'entre nous ont déjà utilisé MySql et c'est une base de donnée très performante.
 
 # arborescence des fichiers 
 Vu que nous utilisons Flask nous allons utiliser celle qui est conseillée par celui ci
