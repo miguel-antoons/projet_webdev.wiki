@@ -64,7 +64,9 @@ Bouton ajouter et supprimer
 <summary>4. Création d'étiquette pour des coffrets à fusibles</summary>
 En tant qu'utilisateur du programme, j'aimerais créer et imprimer des étiquettes pour des coffrets à fusibles dans le but de rendre le repérage des circuits plus rapide et propre. La taille de ces étiquettes doivent correspondre aux normes imposées par les coffrets à fusibles.
 
-La page est destiné à cette tâche sera composé d'un tableau avec toutes les étiquettes (1 étiquette = 1 colonne du tableau). L'utilisateur pourra jouter et supprimer des lignes de ce tableau et doit également pouvoir faire varier la taille des étiquettes.
+La page est destiné à cette tâche sera composé d'un tableau avec toutes les étiquettes (1 étiquette = 1 colonne du tableau).
+* Chaque étiquette seras divisé en case qui représenterons chacune une zone (Prise, lumière), la pièce de la zone ainsi que son étage.
+* L'utilisateur pourra jouter et supprimer des lignes de ce tableau et doit également pouvoir faire varier la taille des étiquettes.
 
 ![étiquettes](http://idata.over-blog.com/3/05/95/10/-lectricit-/logiciel_-tiquettes_tableau_-lectrique.jpg)
 
