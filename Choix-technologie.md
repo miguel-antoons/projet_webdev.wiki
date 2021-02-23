@@ -13,7 +13,8 @@ Certains d'entre nous ont déjà utilisé MySql et c'est une base de donnée tr�
 # arborescence des fichiers 
 Vu que nous utilisons Flask nous allons utiliser celle qui est conseillée par celui ci
 
-server   
+server
+   * app.py
    * static   
       *  main.css  
       *  ...css  
