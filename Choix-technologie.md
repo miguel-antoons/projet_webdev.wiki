@@ -4,6 +4,9 @@ Nous sommes déjà tous à l'aise avec le python et contrairement au php le pyth
 
 ![python vs php](https://www.guru99.com/images/1/122118_0442_PythonVsPHP2.png)
 
+Flask ou Django: 
+Flask est plus simple d'utilisation et est pratique pour des petites application. (src : [https://hackr.io/blog/flask-vs-django](source))
+
 # Frontend 
 React : 
 Le react est plus demandé que l'angular dans le monde professionnel. 
