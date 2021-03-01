@@ -10,6 +10,7 @@ Flask est plus simple d'utilisation et est pratique pour des petites application
 # Frontend 
 React : 
 Le react est plus demandé que l'angular dans le monde professionnel. 
+[https://hackernoon.com/angular-vs-react-the-deal-breaker-7d76c04496bc](react vs angular)
 
 # Base de données 
 MySql : 
