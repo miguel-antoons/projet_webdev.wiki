@@ -17,6 +17,8 @@ Le react est plus demandé que l'angular dans le monde professionnel.
 # Base de données 
 MySql : 
 Certains d'entre nous ont déjà utilisé MySql et c'est une base de donnée très performante.
+De gros sites comme Facebook, Google, ... utlisent mysql
+[source :](https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr)
 
 # arborescence des fichiers 
 Vu que nous utilisons Flask nous allons utiliser celle qui est conseillée par celui ci
