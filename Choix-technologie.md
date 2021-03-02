@@ -24,29 +24,30 @@ source : [https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr](h
 # arborescence des fichiers 
 Vu que nous utilisons Flask et react nous allons utiliser celle qui est conseillée par ceux-ci
 
-* server
-└──app.py
+* server 
+└──app.py 
 
-* client
-├── node_modules
-├── package-lock.json
-├── package.json
-├── public
-│   ├── favicon.ico
-│   ├── index.html
-│   ├── logo192.png
-│   ├── logo512.png
-│   ├── manifest.json
-│   └── robots.txt
-└── src
-    ├── App.css
-    ├── App.js
-    ├── App.test.js
-    ├── index.css
-    ├── index.js
-    ├── logo.svg
-    ├── serviceWorker.js
-    └── setupTests.js
+
+* client 
+├── node_modules 
+├── package-lock.json 
+├── package.json 
+├── public 
+│   ├── favicon.ico 
+│   ├── index.html 
+│   ├── logo192.png 
+│   ├── logo512.png 
+│   ├── manifest.json 
+│   └── robots.txt 
+└── src 
+    ├── App.css 
+    ├── App.js 
+    ├── App.test.js 
+    ├── index.css 
+    ├── index.js 
+    ├── logo.svg 
+    ├── serviceWorker.js 
+    └── setupTests.js 
 
 # Mise en place du backend 
 rien
