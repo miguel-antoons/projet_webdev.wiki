@@ -32,13 +32,13 @@ Vu que nous utilisons Flask et react nous allons utiliser celle qui est conseill
 ├── node_modules 
 ├── package-lock.json 
 ├── package.json 
-├── public 
-│   ├── favicon.ico 
-│   ├── index.html 
-│   ├── logo192.png 
-│   ├── logo512.png 
-│   ├── manifest.json 
-│   └── robots.txt 
+├── public
+│   ├── favicon.ico
+│   ├── index.html
+│   ├── logo192.png
+│   ├── logo512.png
+│   ├── manifest.json
+│   └── robots.txt
 └── src 
     ├── App.css 
     ├── App.js 
