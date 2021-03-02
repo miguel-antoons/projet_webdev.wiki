@@ -31,7 +31,7 @@ Vu que nous utilisons Flask et react nous allons utiliser celle qui est conseill
 * client  
 ├── node_modules  
 ├── package-lock.json  
-├── package.json  
+├── package.json   
 ├── public 
 │   ├── favicon.ico  
 │   ├── index.html  
