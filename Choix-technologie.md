@@ -25,15 +25,26 @@ Tandis que Django nous offre moins  adapté pour de petite application, il utili
 
 # Frontend 
 React : 
-Le react est plus demandé que l'angular dans le monde professionnel. 
+
+
+Pourquoi nous avons choisi React : 
+
+* React ne fonctionne qu'avec du JavaScript un langage qui nous est fortement familier et avec lequel nous somme à l'aise.
+* React dispose de DOM virtuel, ce qui est plus léger et rapide pour effectuer des manipulations.
+* Le react est plus demandé que l'angular dans le monde professionnel. 
+
 ![react vs angular](https://hackernoon.com/hn-images/1*mCZHGRCANQg-aDS_gmwMeQ.jpeg)
 source : [react vs angular](https://hackernoon.com/angular-vs-react-the-deal-breaker-7d76c04496bc)
 
 
 # Base de données 
 MySql : 
-Certains d'entre nous ont déjà utilisé MySql et c'est une base de donnée très performante.
-De gros sites comme Facebook, Google, ... utlisent mysql 
+
+Pourquoi nous avons choisis Mysql
+
+* Mysql est un logiciel gratuit.
+* Il est facile à prendre en main, de plus Certains d'entre nous ont déjà utilisé MySql .
+* C'est une base de donnée très performante.
 
 source : [https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr](https://www.mysql.com/fr/why-mysql/?main=1&topic=12&type=22&lang=fr)
 
