@@ -1,26 +1,33 @@
 **Wiki**
 
-* [Home]()
+* [Home](https://github.com/Miguel-Antoons/projet_webdev/wiki)
 
 **User stories - all**
-* [US 1]()
-* [US 2]()
-* [US 3]()
-* [US 4]()
-* [US 5]()
-* [US 6]()
-* [US 7]()
-* [US 8]()
+* [User stories](https://github.com/Miguel-Antoons/projet_webdev/wiki/User-Stories)
+
+**Fonctionalités**
+* [Articles](https://github.com/Miguel-Antoons/projet_webdev/wiki/Articles)
+* [Clients](https://github.com/Miguel-Antoons/projet_webdev/wiki/Clients)
+* [Devis](https://github.com/Miguel-Antoons/projet_webdev/wiki/Devis)
+* [Facturation](https://github.com/Miguel-Antoons/projet_webdev/wiki/Facturation)
+* [Listes d’articles](https://github.com/Miguel-Antoons/projet_webdev/wiki/Liste-d'articles)
+* [Paramètrage](https://github.com/Miguel-Antoons/projet_webdev/wiki/Paramètrage)
+* [Programme d’étiquettes](https://github.com/Miguel-Antoons/projet_webdev/wiki/Programme-d'étiquettes)
+* [Suivi de matériel](https://github.com/Miguel-Antoons/projet_webdev/wiki/Suivi-de-matériel)
 
 **User stories - personnelles**
-* [Alexis]()
-* [Maxime]()
+* [Alexis](https://github.com/Miguel-Antoons/projet_webdev/wiki/Alexis-US-Personnelle)
+* [Maxime](https://github.com/Miguel-Antoons/projet_webdev/wiki/Maxime-US-personnelle)
 * [Merwane]()
-* [Miguel]()
+* [Miguel](https://github.com/Miguel-Antoons/projet_webdev/wiki/Miguel---US-personnelle)
 
-**User stories - Critères d’acceptation **
-* [US 1]()
-* [US 2]()
-* [US 3]()
-* [US 4]()
-* ù=:;,
+**User stories - Critères d’acceptation**
+* [US 1](https://github.com/Miguel-Antoons/projet_webdev/wiki/US---1-:-critères-d’acceptation)
+* [US 2](https://github.com/Miguel-Antoons/projet_webdev/wiki/US-2-:-critères-d’acceptation)
+* [US 3](https://github.com/Miguel-Antoons/projet_webdev/wiki/US----3-:-Critères-d’acceptation)
+* [US 4](https://github.com/Miguel-Antoons/projet_webdev/wiki/US---4-:-Critères-d’acceptation)
+* [US 5](https://github.com/Miguel-Antoons/projet_webdev/wiki/US-5-:-Critères-d’acceptation)
+
+**Autres**
+* [Choix des technologies](https://github.com/Miguel-Antoons/projet_webdev/wiki/Choix-technologie)
+* [Interactions avec le client](https://github.com/Miguel-Antoons/projet_webdev/wiki/Interactions-clients)
