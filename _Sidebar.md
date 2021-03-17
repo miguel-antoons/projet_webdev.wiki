@@ -1,9 +1,9 @@
 **Wiki**
 
 * [Home](https://github.com/Miguel-Antoons/projet_webdev/wiki)
-
-**User stories - all**
 * [User stories](https://github.com/Miguel-Antoons/projet_webdev/wiki/User-Stories)
+* [Choix des technologies](https://github.com/Miguel-Antoons/projet_webdev/wiki/Choix-
+* [Interactions avec le client](https://github.com/Miguel-Antoons/projet_webdev/wiki/Interactions-clients)
 
 **Fonctionalités**
 * [Articles](https://github.com/Miguel-Antoons/projet_webdev/wiki/Articles)
@@ -27,7 +27,3 @@
 * [US 3](https://github.com/Miguel-Antoons/projet_webdev/wiki/US----3-:-Critères-d’acceptation)
 * [US 4](https://github.com/Miguel-Antoons/projet_webdev/wiki/US---4-:-Critères-d’acceptation)
 * [US 5](https://github.com/Miguel-Antoons/projet_webdev/wiki/US-5-:-Critères-d’acceptation)
-
-**Autres**
-* [Choix des technologies](https://github.com/Miguel-Antoons/projet_webdev/wiki/Choix-technologie)
-* [Interactions avec le client](https://github.com/Miguel-Antoons/projet_webdev/wiki/Interactions-clients)
