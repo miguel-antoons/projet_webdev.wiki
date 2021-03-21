@@ -18,7 +18,7 @@
 **User stories - personnelles**
 * [Alexis](https://github.com/Miguel-Antoons/projet_webdev/wiki/Alexis-US-Personnelle)
 * [Maxime](https://github.com/Miguel-Antoons/projet_webdev/wiki/Maxime-US-personnelle)
-* [Merwane]()
+* [Merwane](https://github.com/Miguel-Antoons/projet_webdev/wiki/Merwane-US-Personelle)
 * [Miguel](https://github.com/Miguel-Antoons/projet_webdev/wiki/Miguel---US-personnelle)
 
 **User stories - Critères d’acceptation**
