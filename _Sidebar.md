@@ -30,6 +30,6 @@
 
 **API**
 
-*[Schema API](https://github.com/Miguel-Antoons/projet_webdev/wiki/sch%C3%A9ma-API)
-*[Description API](https://github.com/Miguel-Antoons/projet_webdev/wiki/description-API)
+* [Schema API](https://github.com/Miguel-Antoons/projet_webdev/wiki/sch%C3%A9ma-API)
+* [Description API](https://github.com/Miguel-Antoons/projet_webdev/wiki/description-API)
 
