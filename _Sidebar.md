@@ -27,6 +27,8 @@
 * [US 3](https://github.com/Miguel-Antoons/projet_webdev/wiki/US----3-:-Critères-d’acceptation)
 * [US 4](https://github.com/Miguel-Antoons/projet_webdev/wiki/US---4-:-Critères-d’acceptation)
 * [US 5](https://github.com/Miguel-Antoons/projet_webdev/wiki/US-5-:-Critères-d’acceptation)
+
 **API**
--Schema API
+*[Schéma API](https://github.com/Miguel-Antoons/projet_webdev/wiki/sch%C3%A9ma-API)
+
 *Description
