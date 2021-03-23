@@ -1,4 +1,8 @@
-En tant qu'utilisateur du programme, j'aimerais pouvoir enregistrer des clients dans le but de pouvoir les lier à une facture ou un devis. Les champs à compléter pour un client sont : 
+# User Story 3 : S'enregistrer en tant que client
+
+En tant qu'utilisateur du programme, j'aimerais pouvoir m'enregistrer en tant que clients dans le but de pouvoir me lier à une facture ou un devis et faciliter l'accès aux clients qui ont déjà interagis avec le logiciel. 
+
+## Les champs à compléter pour un client sont : 
 
 * nom (Obligatoire),
 *  prénom (Obligatoire), 
@@ -12,9 +16,12 @@ En tant qu'utilisateur du programme, j'aimerais pouvoir enregistrer des clients 
 * e-mail(optionnel), 
 * un commentaire(optionnel).
 
+## Possibilité d'interactions
+
 1. Enregistrement de clients : 
 
-Lors de la création d'un client, vous aurez un formulaire qui vous permettras d'entrer l'ensemble des données du client vers la base de données sur le serveur. Une base de données seras créé pour pouvoir accueillir les clients seras décomposée en plusieurs tables : une table avec les données générale, ensuite une table qui servira de langues, une de pays ... . Un bouton save permettras envoyer les données vers la base de données.
+Lors de la création d'un client, vous aurez un formulaire qui vous permettras d'entrer l'ensemble des données du client vers la base de données sur le serveur. Une base de données seras créé pour pouvoir accueillir les clients seras décomposée en plusieurs tables : une table avec les données générale, ensuite une table qui servira de langues, une de pays,... 
+Un bouton "Enregistrer" permettras envoyer les données vers la base de données pour les sauvegarder.
 
 2. Visualisation des clients enregistrer 
 
