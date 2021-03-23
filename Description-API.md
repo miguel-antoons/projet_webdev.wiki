@@ -47,10 +47,6 @@ Les paramètres de requête JSON en méthode post sont :
 * titre
 * langue
 
-
-
-
-
 ## Réponse
 
 La réponse ce mon api enregistrement_client est l'envoie des données de mon formulaire vers le serveur FLASK qui enregistreras cela dans une base de données.
@@ -61,6 +57,8 @@ Pour un monsieur Eric Zemour de la société FranceHaineuse avec la langue FR, q
 
 Et me rétorque cela : 
 127.0.0.1 - - [23/Mar/2021 19:52:19] "POST /api/enregistrement_client HTTP/1.1" 200 , qu'une requête GET à bien été sollicité.
+
+
 
 
 
