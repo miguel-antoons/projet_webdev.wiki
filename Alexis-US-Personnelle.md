@@ -18,7 +18,7 @@ En tant qu'utilisateur du programme, j'aimerais pouvoir m'enregistrer en tant qu
 
 ### Croquis
 
-![](https://github.com/Miguel-Antoons/projet_webdev/blob/main/Image-Wiki/NouveauClient.PNG)
+![](https://github.com/Miguel-Antoons/projet_webdev/blob/main/Image-Wiki/NouveauClientV2.PNG)
 
 ### Possibilité d'interactions
 
