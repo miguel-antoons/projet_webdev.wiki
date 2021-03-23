@@ -18,7 +18,7 @@ Pour un programme conçu dans le domaine de construction et rénovation de bâti
 
 Une ressource Clients pourrait comporter comme informations supplémentaires : 
 
-* nom =  
+* nom 
 * prenom 
 * titre 
 * societe 
@@ -30,6 +30,46 @@ Quand notre utilisateur ajoute un client en utilisant l'application Web, cela do
 2. la requête met à jour la base de données pour qu'il ait un client en plus.
 
 ## ENDPOINTS
+
+L’URL de la requête est l’endpoint complet que vous utilisez pour votre requête. Il associe le nom de domaine + le path de votre ressource. À présent, vous savez comment accéder aux données que vous souhaitez ! 
+
+### Exemple pour l'ajout de client : 
+
+http://localhost:5000/api/enregistrement_client
+
+## Paramètres 
+
+Les paramètres de requête JSON en méthode post sont : 
+
+* name
+* firstName
+* societe
+* titre
+* langue
+
+
+
+
+
+## Réponse
+
+La réponse ce mon api enregistrement_client est l'envoie des données de mon formulaire vers le serveur FLASK qui enregistreras cela dans une base de données.
+
+### exemple
+
+Pour un monsieur Eric Zemour de la société FranceHaineuse avec la langue FR, qui seras enregistré, la requête JSON que recevra mon serveur flask est **{'name': 'Eric', 'firstName': 'Zemour', 'societe': 'FranceHaineuse', 'titre': 'Mr', 'langue': 'FR'}**
+
+Et me rétorque cela : 
+127.0.0.1 - - [23/Mar/2021 19:52:19] "POST /api/enregistrement_client HTTP/1.1" 200 , qu'une requête GET à bien été sollicité.
+
+
+
+
+
+
+
+
+
 
 
 
