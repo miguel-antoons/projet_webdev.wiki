@@ -16,6 +16,10 @@ En tant qu'utilisateur du programme, j'aimerais pouvoir m'enregistrer en tant qu
 * E-mail(optionnel), 
 * Un commentaire(optionnel).
 
+### Croquis
+
+![](https://github.com/Miguel-Antoons/projet_webdev/blob/main/Image-Wiki/NouveauClient.PNG)
+
 ### Possibilité d'interactions
 
 1. Enregistrement de clients : 
