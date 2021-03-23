@@ -2,21 +2,21 @@
 
 En tant qu'utilisateur du programme, j'aimerais pouvoir m'enregistrer en tant que clients dans le but de pouvoir me lier à une facture ou un devis et faciliter l'accès aux clients qui ont déjà interagis avec le logiciel. 
 
-## Les champs à compléter pour un client sont : 
+### Les champs à compléter pour un client sont : 
 
-* nom (Obligatoire),
-*  prénom (Obligatoire), 
+* Nom (Obligatoire),
+* Prénom (Obligatoire), 
 * Titre (Mme., Mr., ...) : obligatoire (Mr. par défaut),
-* société (Obligatoire), 
-* adresse (optionnel), 
+* Société (Obligatoire), 
+* Adresse (optionnel), 
 * n° de TVA (optionnel), 
-* langue (FR ou NL) obligatoire (FR par défaut),
-* nom de l'architecte(optionnel),
-* téléphone(optionnel), 
-* e-mail(optionnel), 
-* un commentaire(optionnel).
+* Langue (FR ou NL) obligatoire (FR par défaut),
+* Nom de l'architecte(optionnel),
+* Téléphone(optionnel), 
+* E-mail(optionnel), 
+* Un commentaire(optionnel).
 
-## Possibilité d'interactions
+### Possibilité d'interactions
 
 1. Enregistrement de clients : 
 
