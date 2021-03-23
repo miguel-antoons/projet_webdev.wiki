@@ -1,4 +1,4 @@
-# User story 3: description détaillée
+# User story 7: description détaillée
 « En tant qu’utilisateur du programme, j’aimerais pouvoir modifier et ajouter des articles dans le but d’adapter ce dernier aux besoins du client. 
 
 ### 1. Ajouter un article
