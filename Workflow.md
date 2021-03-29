@@ -1,11 +1,13 @@
 # Workflow
 ## Trello
 Sur Trello, on retrouve comme indiqué par les consignes, 5 colonnes: 
-* Backlog,
-* ToDo,
-* Doing,
-* Testing,
-* Done.
+* **Backlog**,
+* **ToDo**,
+* **Doing**,
+* **Testing**,
+* **Done**.
+<br>
+
 Au début du projet, la colonne backlog a été remplie avec le différents user stories discutés ensemble avec le client. Chaque user story est découpée en un nombre de tâches techniques selon la grandeur de la user story. Une fois le travail commencé, on a veillé à toujours avoir entre 5 et 10 tâches dans le colonne Doing. <br>
 Chaque membre de l’équipe prend une tâche (dans des cas exceptionnels 2) et la met dans sa colonne doing le temps qu’il fasse cette tâche. Si lorsque ce membre prend une tâche il rest moins de 5 tâches dans la colonne doing, c’est à ce membre de remplir la colonne doing en découpant une autre user story.<br>
 Une fois la tâche terminée, la tâche est déplacée dans la colonne testing et le membre de l’équipe demande à quelqu’un de valider son travail. Une fois que le travail a été validé et que le coach à vérifié le travail, la tâche est déplacée dans la colonne done.
