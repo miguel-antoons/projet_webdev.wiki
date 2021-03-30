@@ -33,13 +33,37 @@ Quand notre utilisateur ajoute un client en utilisant l'application Web, cela do
 
 L’URL de la requête est l’endpoint complet que vous utilisez pour votre requête. Il associe le nom de domaine + le path de votre ressource. À présent, vous savez comment accéder aux données que vous souhaitez ! 
 
-Facturation 
-Devis : création, modification, impression, enregistrement et suppression,
-Articles : ajout, modification, enregistrement et suppression,
-Clients : ajout, modification, enregistrement et suppression,
-Listes d'articles : création, modification, impression, enregistrement et suppression,
-Étiquettes : création, modification, impression, enregistrement et suppression,
-Suivi de matériel emprunté : ajout, modification, suppression et enregistrement.
+Facturation  création, modification, impression, enregistrement et suppression,
+
+<table>
+<thead>
+<tr>
+
+<th>#</th>
+
+<th>Route</th>
+
+<th>Méthode</th>
+
+<th>Type</th>
+
+<th> Route complet</th>
+
+<th>Description</th>
+
+</tr>
+</thead>
+<body>
+</body>
+</table>
+
+
+Devis 
+Articles
+Clients 
+Listes d'articles
+Étiquettes 
+Suivi de matériel emprunté 
 
 ### Exemple pour l'ajout de client : 
 
