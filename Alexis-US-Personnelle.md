@@ -1,8 +1,8 @@
-# User Story 3 : S'enregistrer en tant que client
+# User Story 3 : Enregistrer un client
 
-En tant qu'utilisateur du programme, j'aimerais pouvoir m'enregistrer en tant que clients dans le but de pouvoir me lier à une facture ou un devis et faciliter l'accès aux clients qui ont déjà interagis avec le logiciel. 
+En tant qu'utilisateur du programme, j'aimerais pouvoir enregistrer un client dans le but de pouvoir le lier à une facture ou un devis et faciliter la réutilisation des informations clients qui ont déjà eu recours à nos services. 
 
-### Les champs à compléter pour un client sont : 
+### Les champs à compléter pour ajouter un client sont : 
 
 * Nom (Obligatoire),
 * Prénom (Obligatoire), 
