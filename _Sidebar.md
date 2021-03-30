@@ -34,5 +34,5 @@
 * [Description API](https://github.com/Miguel-Antoons/projet_webdev/wiki/description-API)
 
 **Equipe**
-*[Déroulement dans l'équipe](https://github.com/Miguel-Antoons/projet_webdev/wiki/D%C3%A9roulement-dans-l'%C3%A9quipe)
+* [Déroulement dans l'équipe](https://github.com/Miguel-Antoons/projet_webdev/wiki/D%C3%A9roulement-dans-l'%C3%A9quipe)
 
