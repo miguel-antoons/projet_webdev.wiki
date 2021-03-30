@@ -142,8 +142,12 @@ Une page sera spécialement destiné à la modfication de l'ensemble des ces par
 
 
 
+
+
+# Faible
+***
 <details>
-<summary>1. Suivre matériel emprunté</summary>
+<summary>12. Suivre matériel emprunté</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir suivre le matériel emprunté (stocké dans une base de données) dans le but de pouvoir récupérer rapidement ce matériel en cas de besoin. 
 
 Cette page contiendra une liste et un petit formulaire:
@@ -151,9 +155,6 @@ Cette page contiendra une liste et un petit formulaire:
 * **Le petit formulaire** sera conçu à partir de 4 champs d'input: le matériel emprunté, le nom de la personne qui emprunte, les coordonnées et une quantité. Tous ces champs devront être remplis manuellement.
 
 </details>
-
-# Faible
-***
 
 <details>
 <summary>1. sélection des éléments à imprimer</summary>
