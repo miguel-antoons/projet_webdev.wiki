@@ -43,7 +43,7 @@ Suivi de matériel emprunté : ajout, modification, suppression et enregistremen
 
 ### Exemple pour l'ajout de client : 
 
-http://localhost:5000/api/enregistrement_client
+http://localhost:5000/api/clients/ajout
 
 ## Paramètres 
 
