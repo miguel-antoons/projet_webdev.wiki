@@ -467,7 +467,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 ## Paramètres 
 
-Les paramètres de requête JSON en méthode post sont : 
+Les paramètres d'une requête JSON pour ajout un client en POST sont : 
 
 * name
 * firstName
