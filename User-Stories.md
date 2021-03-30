@@ -98,6 +98,13 @@ PRIORITÉ: élevée
 </details>
 
 <details>
+<summary>7. Lister le matériel consommable</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir faire une liste de matériel consommable (pas le même matériel que sur les devis!!!), utilisée lors d'une installation chez un client (une liste pareil est faite lorsqu'une estimation de prix par devis est trop difficile, alors au lieu de créer un devis la société note tout le matériel utilisé et facture de cette façon le client) dans le but de pouvoir calculer plus facile- et rapidement les prix. 
+Les prix sont souvent recherchés sur le Netstore chez Rexel, mais certains prix sont ajoutés et enregistrés manuellement et localement.
+
+</details>
+
+<details>
 <summary>11. Modification des parties statiques</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir modifier les parties statiques des différents documents (en-tête, pied de page, introduction, ...) à un seul endroit dans le programme.
 
@@ -111,12 +118,7 @@ En tant qu'utilisateur du programme, j'aimerais pouvoir lier des devis à des fa
 --> ajouter un champs "n° de devis" à la age de création de factures.
 </details>
 
-<details>
-<summary>7. Lister le matériel consommable</summary>
-En tant qu'utilisateur du programme, j'aimerais pouvoir faire une liste de matériel consommable (pas le même matériel que sur les devis!!!), utilisée lors d'une installation chez un client (une liste pareil est faite lorsqu'une estimation de prix par devis est trop difficile, alors au lieu de créer un devis la société note tout le matériel utilisé et facture de cette façon le client) dans le but de pouvoir calculer plus facile- et rapidement les prix. 
-Les prix sont souvent recherchés sur le Netstore chez Rexel, mais certains prix sont ajoutés et enregistrés manuellement et localement.
 
-</details>
 
 
 <details>
