@@ -74,7 +74,7 @@ Bouton ajouter et supprimer
 </details>
 
 <details>
-<summary>4. Création d'étiquette pour des coffrets à fusibles</summary>
+<summary>5. Création d'étiquette pour des coffrets à fusibles</summary>
 En tant qu'utilisateur du programme, j'aimerais créer et imprimer des étiquettes pour des coffrets à fusibles dans le but de rendre le repérage des circuits plus rapide et propre. La taille de ces étiquettes doivent correspondre aux normes imposées par les coffrets à fusibles.
 
 La page est destiné à cette tâche sera composé d'un tableau avec toutes les étiquettes (1 étiquette = 1 colonne du tableau).
