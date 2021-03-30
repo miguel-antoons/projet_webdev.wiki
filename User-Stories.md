@@ -95,7 +95,7 @@ Une page sera spécialement destiné à la modfication de l'ensemble des ces par
 </details>
 
 <details>
-<summary>6. Lier devis et factures</summary>
+<summary>9. Lier devis et factures</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir lier des devis à des factures pour accélérer la création de factures.
 
 --> ajouter un champs "n° de devis" à la age de création de factures.
