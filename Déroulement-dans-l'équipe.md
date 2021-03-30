@@ -8,6 +8,8 @@ Notre équipe est dans une bonne lancée pour faire le projet, nous effectuons s
 
 Dans l'état général notre système fonctionnent ainsi , nous communiquons énormément toute en travaillant sur le côté. Si l'un de nous à un problème nous somme l'a pour l'aider ou pour le rattraper.
 
+
+
 ## Amélioration Possible
 
 Pour l'instant il n'y a pas de réel amélioration à faire dans notre équipe, tout ce passe pour le mieux avec nos principes : 
