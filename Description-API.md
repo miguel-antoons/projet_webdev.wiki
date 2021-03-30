@@ -62,8 +62,6 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>JSON</td>
 <td>http://localhost:5000/api/Facture</td>
 <td>Obtenez toutes les données des clients enregistrer</td>
-
-
 </tr>
 <tr></tr>
 <tr></tr>
