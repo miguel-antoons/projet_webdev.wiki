@@ -26,7 +26,7 @@ Pour pouvoir faire ça, différents champs sont nécessaires pour la création d
 </details>
 
 <details>
-<summary>2. Impression / création de devis</summary>
+<summary>2. Impression / Création de devis</summary>
 En tant qu'utilisateur du programme j'aimerais pouvoir créer des devis afin de pouvoir estimer le prix des travaux pour le client. Ce devis doit contenir tout le matériel qui sera installé lors des travaux ainsi que les informations du client. ce devis doit pouvoir s'imprimer.
 
 Pour pouoir créer un devis, la page destiné à faire ça devra contenir les champs suivants
