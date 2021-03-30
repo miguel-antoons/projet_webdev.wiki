@@ -88,7 +88,7 @@ La page est destiné à cette tâche sera composé d'un tableau avec toutes les 
 
 
 <details>
-<summary>5. Modification des parties statiques</summary>
+<summary>11. Modification des parties statiques</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir modifier les parties statiques des différents documents (en-tête, pied de page, introduction, ...) à un seul endroit dans le programme.
 
 Une page sera spécialement destiné à la modfication de l'ensemble des ces parties. Sur cette page,l'utilisateur peut modifier, ajouter ou suprimmer ces parties.
