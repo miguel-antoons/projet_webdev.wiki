@@ -35,7 +35,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 * Facturation  création, modification, impression, enregistrement et suppression,
 
-<table>
+<table border="1" >
 <thead>
 <tr>
 
