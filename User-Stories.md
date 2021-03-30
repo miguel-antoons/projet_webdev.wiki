@@ -157,6 +157,14 @@ Cette page contiendra une liste et un petit formulaire:
 </details>
 
 <details>
+<summary>13. Suppression suivi de matériel</summary>
+En tant qu'utilisateur du porgramme, j'aimerais pouvoir suprimmer des instance de matériel emprunté afin de rendre le programme plus clair et éviter de la confusion.
+PRIORITÉ: moyenne
+
+</details>
+
+
+<details>
 <summary>1. sélection des éléments à imprimer</summary>
 En tant qu'utilisateur du programme, j'aimerais, lors de l'impression d'un devis, pouvoir choisir d'imprimer ou non les détails du prix, les titres des étages et des pièces du bâtiment.
 
