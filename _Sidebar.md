@@ -33,6 +33,6 @@
 * [Schema API](https://github.com/Miguel-Antoons/projet_webdev/wiki/sch%C3%A9ma-API)
 * [Description API](https://github.com/Miguel-Antoons/projet_webdev/wiki/description-API)
 
-** Equipe **
-*[deroulement]
+**Equipe**
+*[Déroulement dans l'équipe](https://github.com/Miguel-Antoons/projet_webdev/wiki/D%C3%A9roulement-dans-l'%C3%A9quipe)
 
