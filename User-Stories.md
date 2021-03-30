@@ -111,6 +111,13 @@ PRIORITÉ: élevée
 </details>
 
 <details>
+<summary>9. Lier devis et factures</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir lier des devis à des factures pour accélérer la création de factures.
+
+--> ajouter un champs "n° de devis" à la age de création de factures.
+</details>
+
+<details>
 <summary>10. Sauvegarder et modifier des factures</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir sauvegarder des documents et les réutiliser/modifier afin de corriger des erreurs ou de pouvoir les modifier à long terme. 
 
@@ -127,12 +134,7 @@ En tant qu'utilisateur du programme, j'aimerais pouvoir modifier les parties sta
 Une page sera spécialement destiné à la modfication de l'ensemble des ces parties. Sur cette page,l'utilisateur peut modifier, ajouter ou suprimmer ces parties.
 </details>
 
-<details>
-<summary>9. Lier devis et factures</summary>
-En tant qu'utilisateur du programme, j'aimerais pouvoir lier des devis à des factures pour accélérer la création de factures.
 
---> ajouter un champs "n° de devis" à la age de création de factures.
-</details>
 
 
 
