@@ -105,6 +105,12 @@ Les prix sont souvent recherchés sur le Netstore chez Rexel, mais certains prix
 </details>
 
 <details>
+<summary>8. Modification / enregistrement d'étiquettes</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir modifier un projet à étiquettes à long terme dans le but de pouvoir faire des projets à long terme en une fois et de pouvoir corriger des erreurs.
+PRIORITÉ: élevée
+</details>
+
+<details>
 <summary>10. Sauvegarder et modifier des factures</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir sauvegarder des documents et les réutiliser/modifier afin de corriger des erreurs ou de pouvoir les modifier à long terme. 
 
