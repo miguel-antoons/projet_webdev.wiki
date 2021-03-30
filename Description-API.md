@@ -92,7 +92,12 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 </tr>
 
 <tr>
-
+<td>5.</td>
+<td>/Facture/supprimer/{id}</td>
+<td>DELETE</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Facture/supprimer/{id}</td>
+<td>Supprimer une facture via son ID</td>
 </tr>
 
 </body>
