@@ -2,7 +2,7 @@
 ***
 
 <details>
-<summary>1. Création de facture</summary>
+<summary>1. Impression / Création de facture</summary>
 
 En tant qu'utilisateur du programme, j'aimerais pouvoir créer et imprimer des factures dans le but de pouvoir facturer les travaux faits. Ces factures doivent contenir le prix total à facturer, les informations du client.
 
@@ -26,7 +26,7 @@ Pour pouvoir faire ça, différents champs sont nécessaires pour la création d
 </details>
 
 <details>
-<summary>2. Création de devis</summary>
+<summary>2. Impression / création de devis</summary>
 En tant qu'utilisateur du programme j'aimerais pouvoir créer des devis afin de pouvoir estimer le prix des travaux pour le client. Ce devis doit contenir tout le matériel qui sera installé lors des travaux ainsi que les informations du client. ce devis doit pouvoir s'imprimer.
 
 Pour pouoir créer un devis, la page destiné à faire ça devra contenir les champs suivants
