@@ -33,7 +33,7 @@ Quand notre utilisateur ajoute un client en utilisant l'application Web, cela do
 
 L’URL de la requête est l’endpoint complet que vous utilisez pour votre requête. Il associe le nom de domaine + le path de votre ressource. À présent, vous savez comment accéder aux données que vous souhaitez ! 
 
-Facturation  création, modification, impression, enregistrement et suppression,
+* Facturation  création, modification, impression, enregistrement et suppression,
 
 <table>
 <thead>
@@ -54,6 +54,22 @@ Facturation  création, modification, impression, enregistrement et suppression,
 </tr>
 </thead>
 <body>
+
+<tr>
+<td>1.</td>
+<td>/Facture</td>
+<td>GET</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Facture</td>
+<td>Obtenez toutes les données des clients enregistrer</td>
+
+
+</tr>
+<tr></tr>
+<tr></tr>
+<tr></tr>
+<tr></tr>
+
 </body>
 </table>
 
