@@ -105,6 +105,16 @@ Les prix sont souvent recherchés sur le Netstore chez Rexel, mais certains prix
 </details>
 
 <details>
+<summary>8. Sauvegarder et modifier des factures / devis</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir sauvegarder des documents et les réutiliser/modifier afin de corriger des erreurs ou de pouvoir les modifier à long terme. 
+
+Pour ce faire, une page qui listera l'ensemble des documents devra-t-être conçu. Cette page listera tous les documents créés et à côté de chaque élément de la liste 3 boutons seront présents: 
+* un bouton pour suprimmer
+* un bouton pour modifier
+* un bouton pour imprimer
+</details>
+
+<details>
 <summary>11. Modification des parties statiques</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir modifier les parties statiques des différents documents (en-tête, pied de page, introduction, ...) à un seul endroit dans le programme.
 
@@ -121,15 +131,7 @@ En tant qu'utilisateur du programme, j'aimerais pouvoir lier des devis à des fa
 
 
 
-<details>
-<summary>8. Sauvegarder et modifier des factures / devis</summary>
-En tant qu'utilisateur du programme, j'aimerais pouvoir sauvegarder des documents et les réutiliser/modifier afin de corriger des erreurs ou de pouvoir les modifier à long terme. 
 
-Pour ce faire, une page qui listera l'ensemble des documents devra-t-être conçu. Cette page listera tous les documents créés et à côté de chaque élément de la liste 3 boutons seront présents: 
-* un bouton pour suprimmer
-* un bouton pour modifier
-* un bouton pour imprimer
-</details>
 
 
 <details>
