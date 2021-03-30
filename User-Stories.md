@@ -54,7 +54,7 @@ Bouton ajouter et supprimer
 </details>
 
 <details>
-<summary>3. Formulaire d'ajout et suppression d'articles</summary>
+<summary>4. Formulaire d'ajout et suppression d'articles</summary>
 En tant qu'utilisateur du programme j'aimerais enregistrer des articles dans la base de données de façon à faciliter l'ajout d'articles dans les devis. Ces articles doivent avoir 3 prix différents et 2 libellés (un FR et un NL)
 
 description : 
