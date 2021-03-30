@@ -174,15 +174,296 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 </body>
 </table>
 
-Articles
-Clients 
-Listes d'articles
-Étiquettes 
-Suivi de matériel emprunté 
+### Articles 
 
-### Exemple pour l'ajout de client : 
+<table border="1" >
+<thead>
+<tr>
 
-http://localhost:5000/api/clients/ajout
+<th>#</th>
+
+<th>Route</th>
+
+<th>Méthode</th>
+
+<th>Type</th>
+
+<th> Route complet</th>
+
+<th>Description</th>
+
+</tr>
+</thead>
+<body>
+
+<tr>
+<td>1.</td>
+<td>/Articles</td>
+<td>GET</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Articles</td>
+<td>Obtenez toutes les données des Articles enregistrer</td>
+</tr>
+
+<tr>
+<td>2.</td>
+<td>/Articles/{id}</td>
+<td>GET</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Articles/{id}</td>
+<td>Obtenez  les données d'un Article enregistrer via son ID</td>
+</tr>
+
+<tr>
+<td>3.</td>
+<td>/Articles/ajout</td>
+<td>POST</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Articles/ajout</td>
+<td>Ajoute un Article dans la base de données</td>
+</tr>
+
+<tr>
+<td>4.</td>
+<td>/Articles/modifier/{id}</td>
+<td>PUT</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Articles/modifier/{id}</td>
+<td>Modifier (mettre à jour) un Article via son ID</td>
+</tr>
+
+<tr>
+<td>5.</td>
+<td>/Articles/supprimer/{id}</td>
+<td>DELETE</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Articles/supprimer/{id}</td>
+<td>Supprimer un Article via son ID</td>
+</tr>
+
+</body>
+</table>
+
+
+ 
+
+### Clients
+
+<table border="1" >
+<thead>
+<tr>
+
+<th>#</th>
+
+<th>Route</th>
+
+<th>Méthode</th>
+
+<th>Type</th>
+
+<th> Route complet</th>
+
+<th>Description</th>
+
+</tr>
+</thead>
+<body>
+
+<tr>
+<td>1.</td>
+<td>/Clients</td>
+<td>GET</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Clients</td>
+<td>Obtenez toutes les données des Clients enregistrer</td>
+</tr>
+
+<tr>
+<td>2.</td>
+<td>/Clients/{id}</td>
+<td>GET</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Clients/{id}</td>
+<td>Obtenez  les données d'un Client enregistrer via son ID</td>
+</tr>
+
+<tr>
+<td>3.</td>
+<td>/Clients/ajout</td>
+<td>POST</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Clients/ajout</td>
+<td>Ajoute d'un Client dans la base de données</td>
+</tr>
+
+<tr>
+<td>4.</td>
+<td>/Clients/modifier/{id}</td>
+<td>PUT</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Clients/modifier/{id}</td>
+<td>Modifier (mettre à jour) un Client via son ID</td>
+</tr>
+
+<tr>
+<td>5.</td>
+<td>/Clients/supprimer/{id}</td>
+<td>DELETE</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Clients/supprimer/{id}</td>
+<td>Supprimer un Client via son ID</td>
+</tr>
+
+</body>
+</table>
+
+
+
+
+### Étiquettes
+
+<table border="1" >
+<thead>
+<tr>
+
+<th>#</th>
+
+<th>Route</th>
+
+<th>Méthode</th>
+
+<th>Type</th>
+
+<th> Route complet</th>
+
+<th>Description</th>
+
+</tr>
+</thead>
+<body>
+
+<tr>
+<td>1.</td>
+<td>/Etiquettes</td>
+<td>GET</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Etiquettes</td>
+<td>Obtenez toutes les données des Etiquettes enregistrer</td>
+</tr>
+
+<tr>
+<td>2.</td>
+<td>/Etiquettes/{id}</td>
+<td>GET</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Etiquettes/{id}</td>
+<td>Obtenez  les données d'une Etiquettes enregistrer via son ID</td>
+</tr>
+
+<tr>
+<td>3.</td>
+<td>/Etiquettes/ajout</td>
+<td>POST</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Etiquettes/ajout</td>
+<td>Ajoute d'une Etiquettes dans la base de données</td>
+</tr>
+
+<tr>
+<td>4.</td>
+<td>/Etiquettes/modifier/{id}</td>
+<td>PUT</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Etiquettes/modifier/{id}</td>
+<td>Modifier (mettre à jour) une Etiquettes via son ID</td>
+</tr>
+
+<tr>
+<td>5.</td>
+<td>/Etiquettes/supprimer/{id}</td>
+<td>DELETE</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Etiquettes/supprimer/{id}</td>
+<td>Supprimer une Etiquettes via son ID</td>
+</tr>
+
+</body>
+</table>
+
+ 
+
+
+### Suivi de matériel emprunté 
+
+<table border="1" >
+<thead>
+<tr>
+
+<th>#</th>
+
+<th>Route</th>
+
+<th>Méthode</th>
+
+<th>Type</th>
+
+<th> Route complet</th>
+
+<th>Description</th>
+
+</tr>
+</thead>
+<body>
+
+<tr>
+<td>1.</td>
+<td>/Suivi </td>
+<td>GET</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Suivi </td>
+<td>Obtenez toutes les données des Suivi  enregistrer</td>
+</tr>
+
+<tr>
+<td>2.</td>
+<td>/Suivi /{id}</td>
+<td>GET</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Suivi /{id}</td>
+<td>Obtenez  les données d'un Suivi  enregistrer via son ID</td>
+</tr>
+
+<tr>
+<td>3.</td>
+<td>/Suivi /ajout</td>
+<td>POST</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Suivi /ajout</td>
+<td>Ajoute d'un Suivi dans la base de données</td>
+</tr>
+
+<tr>
+<td>4.</td>
+<td>/Suivi/modifier/{id}</td>
+<td>PUT</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Suivi /modifier/{id}</td>
+<td>Modifier (mettre à jour) un Suivi via son ID</td>
+</tr>
+
+<tr>
+<td>5.</td>
+<td>/Suivi/supprimer/{id}</td>
+<td>DELETE</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Suivi/supprimer/{id}</td>
+<td>Supprimer un Suivi via son ID</td>
+</tr>
+
+</body>
+</table>
+
+
 
 ## Paramètres 
 
