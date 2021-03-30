@@ -105,7 +105,7 @@ Les prix sont souvent recherchés sur le Netstore chez Rexel, mais certains prix
 </details>
 
 <details>
-<summary>8. Sauvegarder et modifier des factures / devis</summary>
+<summary>10. Sauvegarder et modifier des factures</summary>
 En tant qu'utilisateur du programme, j'aimerais pouvoir sauvegarder des documents et les réutiliser/modifier afin de corriger des erreurs ou de pouvoir les modifier à long terme. 
 
 Pour ce faire, une page qui listera l'ensemble des documents devra-t-être conçu. Cette page listera tous les documents créés et à côté de chaque élément de la liste 3 boutons seront présents: 
