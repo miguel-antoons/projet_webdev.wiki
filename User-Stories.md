@@ -40,6 +40,19 @@ Pour pouoir créer un devis, la page destiné à faire ça devra contenir les ch
 *Voir page wiki pour plus de détails 
 </details>
 
+
+<details>
+<summary>3. Enregistrement de client</summary>
+En tant qu'utilisateur du programme j'aimerais enregistrer des clients dans la base de données de façon à stocker les données des clients pour pouvoir les réutiliser par la suite. 
+
+description : 
+Les champs à compléter pour un client sont : nom, prénom, société, adresse, n° de TVA, langue (FR ou NL), nom de larchitecte, téléphone, e-mail et un commentaire.
+PRIORITÉ: très élevée
+
+Bouton ajouter et supprimer 
+
+</details>
+
 <details>
 <summary>3. Formulaire d'ajout et suppression d'articles</summary>
 En tant qu'utilisateur du programme j'aimerais enregistrer des articles dans la base de données de façon à faciliter l'ajout d'articles dans les devis. Ces articles doivent avoir 3 prix différents et 2 libellés (un FR et un NL)
