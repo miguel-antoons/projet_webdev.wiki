@@ -86,6 +86,11 @@ La page est destiné à cette tâche sera composé d'un tableau avec toutes les 
 ![fusibles](https://www.installation-renovation-electrique.com/images/etiquette-tableau-electrique-pictogramme.jpg)
 </details>
 
+<details>
+<summary>6. Modification / enregistrement devis</summary>
+En tant qu'utilisateur du programme, j'aimerais pouvoir modifier des devis créés au paravent dans le but d'adapter ce dernier au besoin du client. Ceci évitera également de devoir réécrire complètement un devis juste pour un changement.
+PRIORITÉ: élevée
+</details>
 
 <details>
 <summary>11. Modification des parties statiques</summary>
