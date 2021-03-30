@@ -33,7 +33,7 @@ Quand notre utilisateur ajoute un client en utilisant l'application Web, cela do
 
 L’URL de la requête est l’endpoint complet que vous utilisez pour votre requête. Il associe le nom de domaine + le path de votre ressource. À présent, vous savez comment accéder aux données que vous souhaitez ! 
 
-* Facturation  création, modification, impression, enregistrement et suppression,
+### Facturation 
 
 <table border="1" >
 <thead>
@@ -104,7 +104,76 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 </table>
 
 
-Devis 
+### Devis 
+
+<table border="1" >
+<thead>
+<tr>
+
+<th>#</th>
+
+<th>Route</th>
+
+<th>Méthode</th>
+
+<th>Type</th>
+
+<th> Route complet</th>
+
+<th>Description</th>
+
+</tr>
+</thead>
+<body>
+
+<tr>
+<td>1.</td>
+<td>/Devis</td>
+<td>GET</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Devis</td>
+<td>Obtenez toutes les données des Devis enregistrer</td>
+</tr>
+
+<tr>
+<td>2.</td>
+<td>/Devis/{id}</td>
+<td>GET</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Devis/{id}</td>
+<td>Obtenez  les données d'un Devis enregistrer via son ID</td>
+</tr>
+
+<tr>
+<td>3.</td>
+<td>/Devis/ajout</td>
+<td>POST</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Devis/ajout</td>
+<td>Ajoute un Devis dans la base de données</td>
+</tr>
+
+<tr>
+<td>4.</td>
+<td>/Devis/modifier/{id}</td>
+<td>PUT</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Devis/modifier/{id}</td>
+<td>Modifier (mettre à jour) un Devis via son ID</td>
+</tr>
+
+<tr>
+<td>5.</td>
+<td>/Devis/supprimer/{id}</td>
+<td>DELETE</td>
+<td>JSON</td>
+<td>http://localhost:5000/api/Devis/supprimer/{id}</td>
+<td>Supprimer un Devis via son ID</td>
+</tr>
+
+</body>
+</table>
+
 Articles
 Clients 
 Listes d'articles
