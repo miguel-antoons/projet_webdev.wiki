@@ -10,13 +10,12 @@ Pour un programme conçu dans le domaine de construction et rénovation de bâti
 * Devis : création, modification, impression, enregistrement et suppression,
 * Articles : ajout, modification, enregistrement et suppression,
 * Clients : ajout, modification, enregistrement et suppression,
-* Listes d'articles : création, modification, impression, enregistrement et suppression,
 * Étiquettes : création, modification, impression, enregistrement et suppression,
 * Suivi de matériel emprunté : ajout, modification, suppression et enregistrement.
 
 ### Exemple :
 
-Une ressource Clients pourrait comporter comme informations supplémentaires : 
+Une ressource Client pourrait comporter comme informations supplémentaires : 
 
 * nom 
 * prenom 
@@ -477,14 +476,16 @@ Les paramètres d'une requête JSON pour ajout un client en POST sont :
 
 ## Réponse
 
-La réponse ce mon api enregistrement_client est l'envoie des données de mon formulaire vers le serveur FLASK qui enregistreras cela dans une base de données.
+La réponse ce mon api /api/Clients/ajout est l'envoie des données de mon formulaire vers le serveur FLASK qui enregistreras cela dans une base de données.
 
 ### exemple
 
-Pour un monsieur Eric Zemour de la société FranceHaineuse avec la langue FR, qui seras enregistré, la requête JSON que recevra mon serveur flask est **{'name': 'Eric', 'firstName': 'Zemour', 'societe': 'FranceHaineuse', 'titre': 'Mr', 'langue': 'FR'}**
+Pour un monsieur Eric Zemour de la société FranceHaineuse avec la langue FR, qui seras enregistré, la requête JSON que recevra mon serveur flask est 
+
+**{'name': 'Eric', 'firstName': 'Zemour', 'societe': 'FranceHaineuse', 'titre': 'Mr', 'langue': 'FR'}**
 
 Et me rétorque cela : 
-127.0.0.1 - - [23/Mar/2021 19:52:19] "POST /api/enregistrement_client HTTP/1.1" 200 , qu'une requête GET à bien été sollicité.
+127.0.0.1 - - [23/Mar/2021 19:52:19] "POST /api/Clients/ajout HTTP/1.1" 200 , qu'une requête POST à bien été sollicité.
 
 
 
