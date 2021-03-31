@@ -60,7 +60,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Facture</td>
-<td>Obtenez toutes les données des factures enregistrer</td>
+<td>Obtenez toutes les données des factures enregistré</td>
 </tr>
 
 <tr>
@@ -69,7 +69,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Facture/{id}</td>
-<td>Obtenez  les données d'une facture enregistrer via son ID</td>
+<td>Obtenez  les données d'une facture enregistrée via son ID</td>
 </tr>
 
 <tr>
@@ -78,7 +78,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>POST</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Facture/ajout</td>
-<td>Ajoute une facture dans la base de données</td>
+<td>Ajoutez une facture dans la base de données</td>
 </tr>
 
 <tr>
@@ -131,7 +131,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Devis</td>
-<td>Obtenez toutes les données des Devis enregistrer</td>
+<td>Obtenez toutes les données des Devis enregistrés</td>
 </tr>
 
 <tr>
@@ -140,7 +140,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Devis/{id}</td>
-<td>Obtenez  les données d'un Devis enregistrer via son ID</td>
+<td>Obtenez  les données d'un Devis enregistré via son ID</td>
 </tr>
 
 <tr>
@@ -201,7 +201,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Articles</td>
-<td>Obtenez toutes les données des Articles enregistrer</td>
+<td>Obtenez toutes les données des Articles enregistrés</td>
 </tr>
 
 <tr>
@@ -210,7 +210,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Articles/{id}</td>
-<td>Obtenez  les données d'un Article enregistrer via son ID</td>
+<td>Obtenez  les données d'un Article enregistré via son ID</td>
 </tr>
 
 <tr>
@@ -274,7 +274,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Clients</td>
-<td>Obtenez toutes les données des Clients enregistrer</td>
+<td>Obtenez toutes les données des Clients enregistrés</td>
 </tr>
 
 <tr>
@@ -283,7 +283,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Clients/{id}</td>
-<td>Obtenez  les données d'un Client enregistrer via son ID</td>
+<td>Obtenez  les données d'un Client enregistré via son ID</td>
 </tr>
 
 <tr>
@@ -292,7 +292,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>POST</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Clients/ajout</td>
-<td>Ajoute d'un Client dans la base de données</td>
+<td>Ajout d'un Client dans la base de données</td>
 </tr>
 
 <tr>
@@ -347,7 +347,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Etiquettes</td>
-<td>Obtenez toutes les données des Etiquettes enregistrer</td>
+<td>Obtenez toutes les données des Etiquettes enregistrées</td>
 </tr>
 
 <tr>
@@ -356,7 +356,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Etiquettes/{id}</td>
-<td>Obtenez  les données d'une Etiquettes enregistrer via son ID</td>
+<td>Obtenez  les données d'une Etiquettes enregistrées via son ID</td>
 </tr>
 
 <tr>
@@ -420,7 +420,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Suivi </td>
-<td>Obtenez toutes les données des Suivi  enregistrer</td>
+<td>Obtenez toutes les données des Suivi  enregistrés</td>
 </tr>
 
 <tr>
@@ -429,7 +429,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Suivi /{id}</td>
-<td>Obtenez  les données d'un Suivi  enregistrer via son ID</td>
+<td>Obtenez  les données d'un Suivi  enregistré via son ID</td>
 </tr>
 
 <tr>
@@ -438,7 +438,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>POST</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Suivi /ajout</td>
-<td>Ajoute d'un Suivi dans la base de données</td>
+<td>Ajout d'un Suivi dans la base de données</td>
 </tr>
 
 <tr>
