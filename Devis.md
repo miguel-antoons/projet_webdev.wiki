@@ -14,8 +14,5 @@ Chaque devis devra **obligatoirement** être lié à un client grâce au numéro
 * Le niveau (étage) du batiment,
 * les différentes pièces du batiment.
 
-### Mobile
-Sur mobile, le programme de devis sera disponible. Cepndant, ce dernier aura des fonctions limités. Les fonctions disponibles sur mobile seront: impression, visualisation des devis existants et supression des devis existants. Ces choix sont faits du au limitations que l'écran d'un téléphone mobile présente.
-
 ### Prototype de la page
 [[images/facturation_devis.png]]
