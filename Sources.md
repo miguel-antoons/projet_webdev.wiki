@@ -9,6 +9,6 @@
 * https://reactjs.org/tutorial/tutorial.html ——> Pour apprendre le React,
 * https://getbootstrap.com/docs/4.0/components/forms/ ——> Pour avoir de l’aide avec Bootstrap,
 * https://flask.palletsprojects.com/en/1.1.x/tutorial/index.html ——> Pour apprendre à utiliser Flask,
-* https://www.w3schools.com/ —-> Pour les rappels d’HTML, CSS, SQL et même Flask.
+* https://www.w3schools.com/ —-> Pour les rappels d’HTML, CSS, SQL et même React.
 <br><br>
 **Malheureusement pas tous les liens ont été retenus et il y a donc une partie qui manque**
