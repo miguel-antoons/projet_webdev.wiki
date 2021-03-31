@@ -1,10 +1,10 @@
 # Description de l'API
 
-Sur ce page vous retrouvez la description de notre  API (ressources, endpoints, paramètres, réponses, exemples, idéalement réalisée avec un outil adapté ...).
+Sur cette page vous retrouvez la description de notre  API (ressources, endpoints, paramètres, réponses, exemples, idéalement réalisée avec un outil adapté ...).
 
-## RESSOURCES
+## Ressources
 
-Pour un programme conçu dans le domaine de construction et rénovation de bâtiments. Les ressources seront : 
+Pour un programme conçu dans le domaine de la construction et la rénovation de bâtiments. Les ressources seront : 
 
 * Facturation : création, modification, impression, enregistrement et suppression,
 * Devis : création, modification, impression, enregistrement et suppression,
@@ -23,14 +23,14 @@ Une ressource Client pourrait comporter comme informations supplémentaires :
 * societe 
 * langue 
 
-Quand notre utilisateur ajoute un client en utilisant l'application Web, cela donne : 
+Quand notre utilisateur ajoute un client en utilisant l'application Web, on passe par 2 étapes : 
 
 1. Notre API envoie la requête du navigateur (le client) aux serveurs de l’application pour l'ajout d'un client  dans une base de données
 2. la requête met à jour la base de données pour qu'il ait un client en plus.
 
-## ENDPOINTS
+## Endpoints
 
-L’URL de la requête est l’endpoint complet que vous utilisez pour votre requête. Il associe le nom de domaine + le path de votre ressource. À présent, vous savez comment accéder aux données que vous souhaitez ! 
+L’URL de la requête est l’endpoint complet que vous utilisez pour votre requête. Il associe le nom de domaine et le path de votre ressource. À présent, vous savez comment accéder aux données que vous souhaitez ! 
 
 ### Facturation 
 
@@ -478,7 +478,7 @@ Les paramètres d'une requête JSON pour ajout un client en POST sont :
 
 La réponse ce mon api /api/Clients/ajout est l'envoie des données de mon formulaire vers le serveur FLASK qui enregistreras cela dans une base de données.
 
-### exemple
+### Exemple
 
 Pour un monsieur Eric Zemour de la société FranceHaineuse avec la langue FR, qui seras enregistré, la requête JSON que recevra mon serveur flask est 
 
@@ -486,18 +486,3 @@ Pour un monsieur Eric Zemour de la société FranceHaineuse avec la langue FR, q
 
 Et me rétorque cela : 
 127.0.0.1 - - [23/Mar/2021 19:52:19] "POST /api/Clients/ajout HTTP/1.1" 200 , qu'une requête POST à bien été sollicité.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
