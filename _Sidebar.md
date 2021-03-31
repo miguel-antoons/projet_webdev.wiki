@@ -3,6 +3,7 @@
 * [Home](https://github.com/Miguel-Antoons/projet_webdev/wiki)
 * [User stories](https://github.com/Miguel-Antoons/projet_webdev/wiki/User-Stories)
 * [Choix des technologies](https://github.com/Miguel-Antoons/projet_webdev/wiki/Choix-technologie)
+* [Sources](https://github.com/Miguel-Antoons/projet_webdev/wiki/Sources)
 
 **Fonctionalités**
 * [Articles](https://github.com/Miguel-Antoons/projet_webdev/wiki/Articles)
@@ -33,8 +34,8 @@
 * [Description API](https://github.com/Miguel-Antoons/projet_webdev/wiki/description-API)
 
 **Equipe**
-* [Bonnes pratiques](https://github.com/Miguel-Antoons/projet_webdev/wiki/D%C3%A9roulement-dans-l'%C3%A9quipe)
+* [Bonnes pratiques](https://github.com/Miguel-Antoons/projet_webdev/wiki/Bonnes-pratiques)
 * [Déroulement dans l'équipe](https://github.com/Miguel-Antoons/projet_webdev/wiki/D%C3%A9roulement-dans-l'%C3%A9quipe)
 * [Interactions avec le client](https://github.com/Miguel-Antoons/projet_webdev/wiki/Interactions-clients)
-* [Workflow](https://github.com/Miguel-Antoons/projet_webdev/wiki/D%C3%A9roulement-dans-l'%C3%A9quipe)
+* [Workflow](https://github.com/Miguel-Antoons/projet_webdev/wiki/Workflow)
 
