@@ -5,6 +5,19 @@
 * [Choix des technologies](https://github.com/Miguel-Antoons/projet_webdev/wiki/Choix-technologie)
 * [Sources](https://github.com/Miguel-Antoons/projet_webdev/wiki/Sources)
 
+**API**
+* [Schema API](https://github.com/Miguel-Antoons/projet_webdev/wiki/sch%C3%A9ma-API)
+* [Description API](https://github.com/Miguel-Antoons/projet_webdev/wiki/description-API)
+
+**Base de données**
+* [Schéma](https://github.com/Miguel-Antoons/projet_webdev/wiki/Sh%C3%A9ma-bdd)
+
+**Equipe**
+* [Bonnes pratiques](https://github.com/Miguel-Antoons/projet_webdev/wiki/Bonnes-pratiques)
+* [Déroulement dans l'équipe](https://github.com/Miguel-Antoons/projet_webdev/wiki/D%C3%A9roulement-dans-l'%C3%A9quipe)
+* [Interactions avec le client](https://github.com/Miguel-Antoons/projet_webdev/wiki/Interactions-clients)
+* [Workflow](https://github.com/Miguel-Antoons/projet_webdev/wiki/Workflow)
+
 **Fonctionalités**
 * [Articles](https://github.com/Miguel-Antoons/projet_webdev/wiki/Articles)
 * [Clients](https://github.com/Miguel-Antoons/projet_webdev/wiki/Clients)
@@ -27,17 +40,3 @@
 * [US 3](https://github.com/Miguel-Antoons/projet_webdev/wiki/US----3-:-Critères-d’acceptation)
 * [US 4](https://github.com/Miguel-Antoons/projet_webdev/wiki/US---4-:-Critères-d’acceptation)
 * [US 5](https://github.com/Miguel-Antoons/projet_webdev/wiki/US-5-:-Critères-d’acceptation)
-
-**API**
-
-* [Schema API](https://github.com/Miguel-Antoons/projet_webdev/wiki/sch%C3%A9ma-API)
-* [Description API](https://github.com/Miguel-Antoons/projet_webdev/wiki/description-API)
-
-**Equipe**
-* [Bonnes pratiques](https://github.com/Miguel-Antoons/projet_webdev/wiki/Bonnes-pratiques)
-* [Déroulement dans l'équipe](https://github.com/Miguel-Antoons/projet_webdev/wiki/D%C3%A9roulement-dans-l'%C3%A9quipe)
-* [Interactions avec le client](https://github.com/Miguel-Antoons/projet_webdev/wiki/Interactions-clients)
-* [Workflow](https://github.com/Miguel-Antoons/projet_webdev/wiki/Workflow)
-
-**Base de données**
-* [Schéma](https://github.com/Miguel-Antoons/projet_webdev/wiki/Sh%C3%A9ma-bdd)
