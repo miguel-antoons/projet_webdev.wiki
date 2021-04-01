@@ -1,1 +1,1 @@
-[[images/Nebo_Web_Development.nebo_Page_1_1.png]]
+[[images/Nebo_Web_Development.nebo_Page_1.png]]
