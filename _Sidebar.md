@@ -40,4 +40,4 @@
 * [Workflow](https://github.com/Miguel-Antoons/projet_webdev/wiki/Workflow)
 
 **Base de données**
-* [Schéma](https://github.com/Miguel-Antoons/projet_webdev/wiki/schéma-bdd)
+* [Schéma](https://github.com/Miguel-Antoons/projet_webdev/wiki/Sh%C3%A9ma-bdd)
