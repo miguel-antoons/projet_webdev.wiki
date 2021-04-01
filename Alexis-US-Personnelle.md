@@ -18,7 +18,7 @@ En tant qu'utilisateur du programme, j'aimerais pouvoir enregistrer un client da
 
 ### Croquis
 
-![](https://github.com/Miguel-Antoons/projet_webdev/blob/main/Image-Wiki/NouveauClientV2.PNG)
+![](https://github.com/Miguel-Antoons/projet_webdev/wiki/images/NouveauClientV2.PNG)
 
 ### Possibilité d'interactions
 

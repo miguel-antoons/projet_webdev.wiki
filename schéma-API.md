@@ -4,7 +4,7 @@ Voici une représentation de la manière dont tourne notre API.
 
 L'API sert d'intermédiaire entre le client (navigateur) et le serveur Web et c'est le moyen par lequel les données sont envoyées aux deux parties. Les données échangés seront tous en JSON (Notation d'objet Javascript).
 
-![Schéma API](https://github.com/Miguel-Antoons/projet_webdev/blob/main/API/SCHEMA-API-projetDev3.JPG)
+![Schéma API](https://github.com/Miguel-Antoons/projet_webdev/wiki/images/SCHEMA-API-projetDev3.JPG)
 
 
 
