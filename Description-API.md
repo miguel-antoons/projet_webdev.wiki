@@ -197,10 +197,10 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/articles</td>
+<td>/article</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/articles</td>
+<td>http://localhost:5000/api/article</td>
 <td>Obtenez toutes les données des Articles enregistrés</td>
 </tr>
 
@@ -215,7 +215,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>3.</td>
-<td>/articles/ajout</td>
+<td>/article/ajout</td>
 <td>POST</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/article/ajout</td>
@@ -270,10 +270,10 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/clients</td>
+<td>/client</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/clients</td>
+<td>http://localhost:5000/api/client</td>
 <td>Obtenez toutes les données des clients enregistrés</td>
 </tr>
 
@@ -343,10 +343,10 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/etiquettes</td>
+<td>/etiquette</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/etiquettes</td>
+<td>http://localhost:5000/api/etiquette</td>
 <td>Obtenez toutes les données des étiquettes enregistrées</td>
 </tr>
 
@@ -389,9 +389,6 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 </body>
 </table>
 
- 
-
-
 ### Suivi de matériel emprunté 
 
 <table border="1" >
@@ -419,16 +416,16 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>/Suivi </td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/suivis </td>
+<td>http://localhost:5000/api/suivi</td>
 <td>Obtenez toutes les données des Suivis  enregistrés</td>
 </tr>
 
 <tr>
 <td>2.</td>
-<td>/Suivi /{id}</td>
+<td>/Suivi/{id}</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Suivi /{id}</td>
+<td>http://localhost:5000/api/Suivi/{id}</td>
 <td>Obtenez  les données d'un Suivi enregistré via son ID</td>
 </tr>
 
