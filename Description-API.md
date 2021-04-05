@@ -46,7 +46,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th>Type</th>
 
-<th> Route complet</th>
+<th>  Route complète </th>
 
 <td>Code retour</th>
 
@@ -124,7 +124,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th>Type</th>
 
-<th> Route complet</th>
+<th>  Route complète </th>
 
 <th> ode de Retour </th>
 
@@ -201,7 +201,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th>Type</th>
 
-<th> Route complet</th>
+<th>  Route complète </th>
 
 <th> Code de Retour </th>
 
@@ -281,7 +281,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th>Type</th>
 
-<th> Route complet</th>
+<th>  Route complète</th>
 
 <th>Code de Retour</th>
 
@@ -361,7 +361,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th>Type</th>
 
-<th> Route complete</th>
+<th> Route complète</th>
 
 <th>Code de Retour</th>
 
@@ -437,7 +437,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th>Type</th>
 
-<th> Route complet</th>
+<th> Route complète</th>
 
 <th>Code de Retour</th>
 
@@ -500,17 +500,6 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 </body>
 </table>
 
-
-
-## Paramètres 
-
-Les paramètres d'une requête JSON pour ajout un client en POST sont : 
-
-* name
-* firstName
-* societe
-* titre
-* langue
 
 ## Réponse
 
