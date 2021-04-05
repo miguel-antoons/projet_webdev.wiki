@@ -56,34 +56,34 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/Facture</td>
+<td>/facture</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Facture</td>
+<td>http://localhost:5000/api/factures</td>
 <td>Obtenez toutes les données des factures enregistré</td>
 </tr>
 
 <tr>
 <td>2.</td>
-<td>/Facture/{id}</td>
+<td>/facture/{id}</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Facture/{id}</td>
+<td>http://localhost:5000/api/facture/{id}</td>
 <td>Obtenez  les données d'une facture enregistrée via son ID</td>
 </tr>
 
 <tr>
 <td>3.</td>
-<td>/Facture/ajout</td>
+<td>/facture/ajout</td>
 <td>POST</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Facture/ajout</td>
+<td>http://localhost:5000/api/facture/ajout</td>
 <td>Ajoutez une facture dans la base de données</td>
 </tr>
 
 <tr>
 <td>4.</td>
-<td>/Facture/modifier/{id}</td>
+<td>/facture/modifier/{id}</td>
 <td>PUT</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Facture/modifier/{id}</td>
@@ -92,10 +92,10 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>5.</td>
-<td>/Facture/supprimer/{id}</td>
+<td>/facture/supprimer/{id}</td>
 <td>DELETE</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Facture/supprimer/{id}</td>
+<td>http://localhost:5000/api/facture/supprimer/{id}</td>
 <td>Supprimer une facture via son ID</td>
 </tr>
 
@@ -127,46 +127,46 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/Devis</td>
+<td>/devis</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Devis</td>
+<td>http://localhost:5000/api/devis</td>
 <td>Obtenez toutes les données des Devis enregistrés</td>
 </tr>
 
 <tr>
 <td>2.</td>
-<td>/Devis/{id}</td>
+<td>/devis/{id}</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Devis/{id}</td>
+<td>http://localhost:5000/api/devis/{id}</td>
 <td>Obtenez  les données d'un Devis enregistré via son ID</td>
 </tr>
 
 <tr>
 <td>3.</td>
-<td>/Devis/ajout</td>
+<td>/devis/ajout</td>
 <td>POST</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Devis/ajout</td>
+<td>http://localhost:5000/api/devis/ajout</td>
 <td>Ajoute un Devis dans la base de données</td>
 </tr>
 
 <tr>
 <td>4.</td>
-<td>/Devis/modifier/{id}</td>
+<td>/devis/modifier/{id}</td>
 <td>PUT</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Devis/modifier/{id}</td>
+<td>http://localhost:5000/api/devis/modifier/{id}</td>
 <td>Modifier (mettre à jour) un Devis via son ID</td>
 </tr>
 
 <tr>
 <td>5.</td>
-<td>/Devis/supprimer/{id}</td>
+<td>/devis/supprimer/{id}</td>
 <td>DELETE</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Devis/supprimer/{id}</td>
+<td>http://localhost:5000/api/devis/supprimer/{id}</td>
 <td>Supprimer un Devis via son ID</td>
 </tr>
 
@@ -197,47 +197,47 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/Articles</td>
+<td>/articles</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Articles</td>
+<td>http://localhost:5000/api/articles</td>
 <td>Obtenez toutes les données des Articles enregistrés</td>
 </tr>
 
 <tr>
 <td>2.</td>
-<td>/Articles/{id}</td>
+<td>/article/{id}</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Articles/{id}</td>
-<td>Obtenez  les données d'un Article enregistré via son ID</td>
+<td>http://localhost:5000/api/article/{id}</td>
+<td>Obtenez  les données d'un article enregistré via son ID</td>
 </tr>
 
 <tr>
 <td>3.</td>
-<td>/Articles/ajout</td>
+<td>/articles/ajout</td>
 <td>POST</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Articles/ajout</td>
-<td>Ajoute un Article dans la base de données</td>
+<td>http://localhost:5000/api/article/ajout</td>
+<td>Ajoute un article dans la base de données</td>
 </tr>
 
 <tr>
 <td>4.</td>
-<td>/Articles/modifier/{id}</td>
+<td>/article/modifier/{id}</td>
 <td>PUT</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Articles/modifier/{id}</td>
-<td>Modifier (mettre à jour) un Article via son ID</td>
+<td>http://localhost:5000/api/article/modifier/{id}</td>
+<td>Modifier (mettre à jour) un article via son ID</td>
 </tr>
 
 <tr>
 <td>5.</td>
-<td>/Articles/supprimer/{id}</td>
+<td>/article/supprimer/{id}</td>
 <td>DELETE</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Articles/supprimer/{id}</td>
-<td>Supprimer un Article via son ID</td>
+<td>http://localhost:5000/api/article/supprimer/{id}</td>
+<td>Supprimer un article via son ID</td>
 </tr>
 
 </body>
@@ -270,47 +270,47 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/Clients</td>
+<td>/clients</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Clients</td>
-<td>Obtenez toutes les données des Clients enregistrés</td>
+<td>http://localhost:5000/api/clients</td>
+<td>Obtenez toutes les données des clients enregistrés</td>
 </tr>
 
 <tr>
 <td>2.</td>
-<td>/Clients/{id}</td>
+<td>/client/{id}</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Clients/{id}</td>
-<td>Obtenez  les données d'un Client enregistré via son ID</td>
+<td>http://localhost:5000/api/client/{id}</td>
+<td>Obtenez  les données d'un client enregistré via son ID</td>
 </tr>
 
 <tr>
 <td>3.</td>
-<td>/Clients/ajout</td>
+<td>/client/ajout</td>
 <td>POST</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Clients/ajout</td>
-<td>Ajout d'un Client dans la base de données</td>
+<td>http://localhost:5000/api/client/ajout</td>
+<td>Ajout d'un client dans la base de données</td>
 </tr>
 
 <tr>
 <td>4.</td>
-<td>/Clients/modifier/{id}</td>
+<td>/client/modifier/{id}</td>
 <td>PUT</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Clients/modifier/{id}</td>
-<td>Modifier (mettre à jour) un Client via son ID</td>
+<td>http://localhost:5000/api/client/modifier/{id}</td>
+<td>Modifier (mettre à jour) un client via son ID</td>
 </tr>
 
 <tr>
 <td>5.</td>
-<td>/Clients/supprimer/{id}</td>
+<td>/client/supprimer/{id}</td>
 <td>DELETE</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Clients/supprimer/{id}</td>
-<td>Supprimer un Client via son ID</td>
+<td>http://localhost:5000/api/client/supprimer/{id}</td>
+<td>Supprimer un client via son ID</td>
 </tr>
 
 </body>
@@ -333,7 +333,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th>Type</th>
 
-<th> Route complet</th>
+<th> Route complete</th>
 
 <th>Description</th>
 
@@ -343,47 +343,47 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/Etiquettes</td>
+<td>/etiquettes</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Etiquettes</td>
-<td>Obtenez toutes les données des Etiquettes enregistrées</td>
+<td>http://localhost:5000/api/etiquettes</td>
+<td>Obtenez toutes les données des étiquettes enregistrées</td>
 </tr>
 
 <tr>
 <td>2.</td>
-<td>/Etiquettes/{id}</td>
+<td>/etiquette/{id}</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Etiquettes/{id}</td>
-<td>Obtenez  les données d'une Etiquettes enregistrées via son ID</td>
+<td>http://localhost:5000/api/etiquette/{id}</td>
+<td>Obtenez  les données d'une étiquette enregistrée via son ID</td>
 </tr>
 
 <tr>
 <td>3.</td>
-<td>/Etiquettes/ajout</td>
+<td>/étiquette/ajout</td>
 <td>POST</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Etiquettes/ajout</td>
-<td>Ajoute d'une Etiquettes dans la base de données</td>
+<td>http://localhost:5000/api/etiquette/ajout</td>
+<td>Ajoute d'une étiquette dans la base de données</td>
 </tr>
 
 <tr>
 <td>4.</td>
-<td>/Etiquettes/modifier/{id}</td>
+<td>/etiquette/modifier/{id}</td>
 <td>PUT</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Etiquettes/modifier/{id}</td>
-<td>Modifier (mettre à jour) une Etiquettes via son ID</td>
+<td>http://localhost:5000/api/etiquette/modifier/{id}</td>
+<td>Modifier (mettre à jour) une etiquette via son ID</td>
 </tr>
 
 <tr>
 <td>5.</td>
-<td>/Etiquettes/supprimer/{id}</td>
+<td>/etiquette/supprimer/{id}</td>
 <td>DELETE</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Etiquettes/supprimer/{id}</td>
-<td>Supprimer une Etiquettes via son ID</td>
+<td>http://localhost:5000/api/etiquette/supprimer/{id}</td>
+<td>Supprimer une étiquette via son ID</td>
 </tr>
 
 </body>
@@ -419,8 +419,8 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>/Suivi </td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Suivi </td>
-<td>Obtenez toutes les données des Suivi  enregistrés</td>
+<td>http://localhost:5000/api/suivis </td>
+<td>Obtenez toutes les données des Suivis  enregistrés</td>
 </tr>
 
 <tr>
@@ -429,34 +429,34 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Suivi /{id}</td>
-<td>Obtenez  les données d'un Suivi  enregistré via son ID</td>
+<td>Obtenez  les données d'un Suivi enregistré via son ID</td>
 </tr>
 
 <tr>
 <td>3.</td>
-<td>/Suivi /ajout</td>
+<td>/suivi/ajout</td>
 <td>POST</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Suivi /ajout</td>
+<td>http://localhost:5000/api/suivi/ajout</td>
 <td>Ajout d'un Suivi dans la base de données</td>
 </tr>
 
 <tr>
 <td>4.</td>
-<td>/Suivi/modifier/{id}</td>
+<td>/suivi/modifier/{id}</td>
 <td>PUT</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Suivi /modifier/{id}</td>
-<td>Modifier (mettre à jour) un Suivi via son ID</td>
+<td>http://localhost:5000/api/suivi/modifier/{id}</td>
+<td>Modifier (mettre à jour) un suivi via son ID</td>
 </tr>
 
 <tr>
 <td>5.</td>
-<td>/Suivi/supprimer/{id}</td>
+<td>/suivi/supprimer/{id}</td>
 <td>DELETE</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/Suivi/supprimer/{id}</td>
-<td>Supprimer un Suivi via son ID</td>
+<td>http://localhost:5000/api/suivi/supprimer/{id}</td>
+<td>Supprimer un suivi via son ID</td>
 </tr>
 
 </body>
