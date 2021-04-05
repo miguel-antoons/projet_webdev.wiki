@@ -48,6 +48,8 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th> Route complet</th>
 
+<td>Code retour</th>
+
 <th>Description</th>
 
 </tr>
@@ -60,6 +62,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/factures</td>
+<td>200 OK</td>
 <td>Obtenez toutes les données des factures enregistré</td>
 </tr>
 
@@ -69,6 +72,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/facture/{id}</td>
+<td>200 OK</td>
 <td>Obtenez  les données d'une facture enregistrée via son ID</td>
 </tr>
 
@@ -78,6 +82,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>POST</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/facture/ajout</td>
+<td>201 CREATED</td>
 <td>Ajoutez une facture dans la base de données</td>
 </tr>
 
@@ -87,6 +92,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>PUT</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Facture/modifier/{id}</td>
+<td>200 OK</td>
 <td>Modifier (mettre à jour) une facture via son ID</td>
 </tr>
 
@@ -96,6 +102,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>DELETE</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/facture/supprimer/{id}</td>
+<td>200 OK</td>
 <td>Supprimer une facture via son ID</td>
 </tr>
 
@@ -119,6 +126,8 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th> Route complet</th>
 
+<th> ode de Retour </th>
+
 <th>Description</th>
 
 </tr>
@@ -131,6 +140,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/devis</td>
+<td>200 OK</td>
 <td>Obtenez toutes les données des Devis enregistrés</td>
 </tr>
 
@@ -140,6 +150,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/devis/{id}</td>
+<td>200 OK</td>
 <td>Obtenez  les données d'un Devis enregistré via son ID</td>
 </tr>
 
@@ -149,6 +160,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>POST</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/devis/ajout</td>
+<td>201 CREATED</td>
 <td>Ajoute un Devis dans la base de données</td>
 </tr>
 
@@ -158,6 +170,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>PUT</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/devis/modifier/{id}</td>
+<td>200 OK</td>
 <td>Modifier (mettre à jour) un Devis via son ID</td>
 </tr>
 
@@ -167,6 +180,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>DELETE</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/devis/supprimer/{id}</td>
+<td>200 OK</td>
 <td>Supprimer un Devis via son ID</td>
 </tr>
 
@@ -189,6 +203,8 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th> Route complet</th>
 
+<th> Code de Retour </th>
+
 <th>Description</th>
 
 </tr>
@@ -201,6 +217,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/article</td>
+<td>200 OK</td>
 <td>Obtenez toutes les données des Articles enregistrés</td>
 </tr>
 
@@ -210,6 +227,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/article/{id}</td>
+<td>200 OK</td>
 <td>Obtenez  les données d'un article enregistré via son ID</td>
 </tr>
 
@@ -219,6 +237,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>POST</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/article/ajout</td>
+<td>201 CREATED</td>
 <td>Ajoute un article dans la base de données</td>
 </tr>
 
@@ -228,6 +247,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>PUT</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/article/modifier/{id}</td>
+<td>200 OK</td>
 <td>Modifier (mettre à jour) un article via son ID</td>
 </tr>
 
@@ -237,6 +257,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>DELETE</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/article/supprimer/{id}</td>
+<td>200 OK</td>
 <td>Supprimer un article via son ID</td>
 </tr>
 
@@ -262,6 +283,8 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th> Route complet</th>
 
+<th>Code de Retour</th>
+
 <th>Description</th>
 
 </tr>
@@ -274,6 +297,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/client</td>
+<td>200 OK</td>
 <td>Obtenez toutes les données des clients enregistrés</td>
 </tr>
 
@@ -283,6 +307,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/client/{id}</td>
+<td>200 OK</td>
 <td>Obtenez  les données d'un client enregistré via son ID</td>
 </tr>
 
@@ -292,6 +317,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>POST</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/client/ajout</td>
+<td>201 CREATED</td>
 <td>Ajout d'un client dans la base de données</td>
 </tr>
 
@@ -301,6 +327,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>PUT</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/client/modifier/{id}</td>
+<td>200 OK</td>
 <td>Modifier (mettre à jour) un client via son ID</td>
 </tr>
 
@@ -310,6 +337,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>DELETE</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/client/supprimer/{id}</td>
+<td>200 OK</td>
 <td>Supprimer un client via son ID</td>
 </tr>
 
@@ -335,6 +363,8 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th> Route complete</th>
 
+<th>Code de Retour</th>
+
 <th>Description</th>
 
 </tr>
@@ -347,6 +377,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/etiquette</td>
+<td>200 OK</td>
 <td>Obtenez toutes les données des étiquettes enregistrées</td>
 </tr>
 
@@ -365,6 +396,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>POST</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/etiquette/ajout</td>
+<td>201 CREATED</td>
 <td>Ajoute d'une étiquette dans la base de données</td>
 </tr>
 
@@ -374,6 +406,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>PUT</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/etiquette/modifier/{id}</td>
+<td>200 OK</td>
 <td>Modifier (mettre à jour) une etiquette via son ID</td>
 </tr>
 
@@ -383,6 +416,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>DELETE</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/etiquette/supprimer/{id}</td>
+<td>200 OK</td>
 <td>Supprimer une étiquette via son ID</td>
 </tr>
 
@@ -405,6 +439,8 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th> Route complet</th>
 
+<th>Code de Retour</th>
+
 <th>Description</th>
 
 </tr>
@@ -417,6 +453,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/suivi</td>
+<td>200 OK</td>
 <td>Obtenez toutes les données des Suivis  enregistrés</td>
 </tr>
 
@@ -426,6 +463,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Suivi/{id}</td>
+<td>200 OK</td>
 <td>Obtenez  les données d'un Suivi enregistré via son ID</td>
 </tr>
 
@@ -435,6 +473,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>POST</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/suivi/ajout</td>
+<td>201 CREATED</td>
 <td>Ajout d'un Suivi dans la base de données</td>
 </tr>
 
@@ -444,6 +483,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>PUT</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/suivi/modifier/{id}</td>
+<td>200 OK</td>
 <td>Modifier (mettre à jour) un suivi via son ID</td>
 </tr>
 
@@ -453,6 +493,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>DELETE</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/suivi/supprimer/{id}</td>
+<td>200 OK</td>
 <td>Supprimer un suivi via son ID</td>
 </tr>
 
