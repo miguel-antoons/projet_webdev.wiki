@@ -61,17 +61,17 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 <td>/facture</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/factures</td>
+<td>http://localhost:5000/api/facture</td>
 <td>200 OK</td>
 <td>Obtenez toutes les données des factures enregistré</td>
 </tr>
 
 <tr>
 <td>2.</td>
-
+<td></td>
 <td>POST</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/facture/ajout</td>
+<td>http://localhost:5000/api/facture</td>
 <td>201 CREATED</td>
 <td>Ajoutez une facture dans la base de données</td>
 
