@@ -126,7 +126,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <th>  Route complète </th>
 
-<th> ode de Retour </th>
+<th> Code de Retour </th>
 
 <th>Description</th>
 
@@ -213,32 +213,34 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/article</td>
+<td rowspan="2" >/article</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/article</td>
+<td rowspan="2" >http://localhost:5000/api/article</td>
 <td>200 OK</td>
 <td>Obtenez toutes les données des Articles enregistrés</td>
 </tr>
 
 <tr>
 <td>2.</td>
+
+<td>POST</td>
+<td>JSON</td>
+
+<td>201 CREATED</td>
+<td>Ajoute un article dans la base de données</td>
+
+</tr>
+
+<tr>
+<td>3.</td>
 <td>/article/{id}</td>
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/article/{id}</td>
 <td>200 OK</td>
 <td>Obtenez  les données d'un article enregistré via son ID</td>
-</tr>
 
-<tr>
-<td>3.</td>
-<td>/article/ajout</td>
-<td>POST</td>
-<td>JSON</td>
-<td>http://localhost:5000/api/article/ajout</td>
-<td>201 CREATED</td>
-<td>Ajoute un article dans la base de données</td>
 </tr>
 
 <tr>
@@ -293,32 +295,34 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/client</td>
+<td rowspan="2" >/client</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/client</td>
+<td rowspan="2" >http://localhost:5000/api/client</td>
 <td>200 OK</td>
 <td>Obtenez toutes les données des clients enregistrés</td>
 </tr>
 
 <tr>
 <td>2.</td>
+
+<td>POST</td>
+<td>JSON</td>
+
+<td>201 CREATED</td>
+<td>Ajout d'un client dans la base de données</td>
+
+</tr>
+
+<tr>
+<td>3.</td>
 <td>/client/{id}</td>
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/client/{id}</td>
 <td>200 OK</td>
 <td>Obtenez  les données d'un client enregistré via son ID</td>
-</tr>
 
-<tr>
-<td>3.</td>
-<td>/client/ajout</td>
-<td>POST</td>
-<td>JSON</td>
-<td>http://localhost:5000/api/client/ajout</td>
-<td>201 CREATED</td>
-<td>Ajout d'un client dans la base de données</td>
 </tr>
 
 <tr>
@@ -373,31 +377,31 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/etiquette</td>
+<td rowspan="2" >/etiquette</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/etiquette</td>
+<td rowspan="2" >http://localhost:5000/api/etiquette</td>
 <td>200 OK</td>
 <td>Obtenez toutes les données des étiquettes enregistrées</td>
 </tr>
 
 <tr>
 <td>2.</td>
+<td>POST</td>
+<td>JSON</td>
+<td>201 CREATED</td>
+<td>Ajoute d'une étiquette dans la base de données</td>
+
+</tr>
+
+<tr>
+<td>3.</td>
 <td>/etiquette/{id}</td>
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/etiquette/{id}</td>
 <td>Obtenez  les données d'une étiquette enregistrée via son ID</td>
-</tr>
 
-<tr>
-<td>3.</td>
-<td>/étiquette/ajout</td>
-<td>POST</td>
-<td>JSON</td>
-<td>http://localhost:5000/api/etiquette/ajout</td>
-<td>201 CREATED</td>
-<td>Ajoute d'une étiquette dans la base de données</td>
 </tr>
 
 <tr>
@@ -449,32 +453,34 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/Suivi </td>
+<td rowspan="2" >/Suivi </td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/suivi</td>
+<td rowspan="2" >http://localhost:5000/api/suivi</td>
 <td>200 OK</td>
 <td>Obtenez toutes les données des Suivis  enregistrés</td>
 </tr>
 
 <tr>
 <td>2.</td>
+
+<td>POST</td>
+<td>JSON</td>
+
+<td>201 CREATED</td>
+<td>Ajout d'un Suivi dans la base de données</td>
+
+</tr>
+
+<tr>
+<td>3.</td>
 <td>/Suivi/{id}</td>
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/Suivi/{id}</td>
 <td>200 OK</td>
 <td>Obtenez  les données d'un Suivi enregistré via son ID</td>
-</tr>
 
-<tr>
-<td>3.</td>
-<td>/suivi/ajout</td>
-<td>POST</td>
-<td>JSON</td>
-<td>http://localhost:5000/api/suivi/ajout</td>
-<td>201 CREATED</td>
-<td>Ajout d'un Suivi dans la base de données</td>
 </tr>
 
 <tr>
