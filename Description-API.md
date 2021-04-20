@@ -509,7 +509,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 ## Réponse
 
-La réponse ce mon api /api/Clients/ajout est l'envoie des données de mon formulaire vers le serveur FLASK qui enregistreras cela dans une base de données.
+Exemple : La réponse pour l'api /api/client est le renvoie de l'ensemble de mes clients sous forme de listes convertis en JSON.
 
 ### Exemple
 
@@ -518,4 +518,4 @@ Pour un monsieur Eric Zemour de la société FranceHaineuse avec la langue FR, q
 **{'name': 'Eric', 'firstName': 'Zemour', 'societe': 'FranceHaineuse', 'titre': 'Mr', 'langue': 'FR'}**
 
 Et me rétorque cela : 
-127.0.0.1 - - [23/Mar/2021 19:52:19] "POST /api/Clients/ajout HTTP/1.1" 200 , qu'une requête POST à bien été sollicité.
+127.0.0.1 - - [23/Mar/2021 19:52:19] "POST /api/Clients HTTP/1.1" 200 , qu'une requête POST à bien été sollicité.
