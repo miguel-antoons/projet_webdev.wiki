@@ -136,32 +136,32 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td>/devis</td>
+<td rowspan="2" >/devis</td>
 <td>GET</td>
 <td>JSON</td>
-<td>http://localhost:5000/api/devis</td>
+<td rowspan="2" >http://localhost:5000/api/devis</td>
 <td>200 OK</td>
 <td>Obtenez toutes les données des Devis enregistrés</td>
 </tr>
 
 <tr>
 <td>2.</td>
+<td>POST</td>
+<td>JSON</td>
+<td>201 CREATED</td>
+<td>Ajoute un Devis dans la base de données</td>
+
+</tr>
+
+<tr>
+<td>3.</td>
 <td>/devis/{id}</td>
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/devis/{id}</td>
 <td>200 OK</td>
 <td>Obtenez  les données d'un Devis enregistré via son ID</td>
-</tr>
 
-<tr>
-<td>3.</td>
-<td>/devis/ajout</td>
-<td>POST</td>
-<td>JSON</td>
-<td>http://localhost:5000/api/devis/ajout</td>
-<td>201 CREATED</td>
-<td>Ajoute un Devis dans la base de données</td>
 </tr>
 
 <tr>
