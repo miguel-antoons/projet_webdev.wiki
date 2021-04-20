@@ -58,7 +58,7 @@ L’URL de la requête est l’endpoint complet que vous utilisez pour votre req
 
 <tr>
 <td>1.</td>
-<td rowspan="2>/facture</td>
+<td rowspan="2" >/facture</td>
 <td>GET</td>
 <td>JSON</td>
 <td>http://localhost:5000/api/facture</td>
