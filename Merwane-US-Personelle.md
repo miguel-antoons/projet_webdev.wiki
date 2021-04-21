@@ -1,22 +1,24 @@
 # User story 1 : description détaillée.
 
-« En tant qu’utilisateur du programme, j’aimerais pouvoir avoir une page d'accueil qui regroupe les différentes fonctionnalités du programme. Ceci me permettrait de pourvoir me diriger directement vers la fonctionnalité voulue. »
+« En tant qu’utilisateur du programme, j’aimerais pouvoir avoir une page permettant la visualisation des clients dans la base de données sous forme de tableau avec des colonnes représentants les éléments important à voir en premier lieu pour un client et des choix actions à pouvoir faire sur un client. 
 
-Cette page contiendra différents boutons qui, lorsque l'utilisateur clique dessus, redirigeront l'utilisateur vers l'application. La page d'accueillir devra donc contenir 7 boutons :
+### Les éléments nécessaires pour cette page : 
 
-* Création de devis → me dirigeras vers le programme qui gèrent la Création de devis. 
-* création de factures → me dirigeras vers le programme qui gèrent la création de factures.
-* Ajout de clients → me dirigeras vers le programme qui gèrent l'Ajout de clients.
-* Ajout de matériel → me dirigeras vers le programme qui gèrent l'Ajout de matériel.
-* Application listes de matériel → me dirigeras vers le programme qui gèrent l'Application listes de matériel.
-* Suivi de matériel emprunté → me dirigeras vers le programme qui gèrent le Suivi de matériel emprunté.
-* Paramétrage des parties statiques → me dirigeras vers le programme qui gèrent le Paramétrage des parties statiques.
+- Un tableau permettant de répertorier les clients avec des en-têtes représentant les ID des clients , son identité, son adresse et numéro de téléphone . 
 
-Pour rendre ces boutons assez clairs, des icônes décrivant les fonctions du programme seront ajoutés.
+- Un colonne actions permettant effectuer des changements sur le client , la suppression du client ou de l'imprimer. 
 
-Un exemple de l'accueil voulu : 
+- une barre de recherche permettant d'effectuer des recherches dans la base de données pour trouver un client précis.
 
-![Exemple Page acceuil](https://github.com/Miguel-Antoons/projet_webdev/blob/main/Image-Wiki/Exemple%20page%20acceuil.png)
+- un moyen de trier la liste des clients par ordre croissant/décroissant basé sur l'identité , son adresse ou son ID.
+
+- Un bouton permettant de renvoyer vers un formulaire pour l'ajout d'un client
+
+
+
+
+
+
 
 
 
