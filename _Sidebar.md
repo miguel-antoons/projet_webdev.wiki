@@ -42,7 +42,7 @@
 * [US 5](https://github.com/Miguel-Antoons/projet_webdev/wiki/US-5-:-Critères-d’acceptation)
 
 **Logiciels et versions**
-*[Logiciels-Versions](https://github.com/miguel-antoons/projet_webdev/wiki/Logiciels-et-versions-utilis%C3%A9es-pour-le-projet)
+* [Logiciels-Versions](https://github.com/miguel-antoons/projet_webdev/wiki/Logiciels-et-versions-utilis%C3%A9es-pour-le-projet)
 
 **RGPD**
 * [RGPD](https://github.com/miguel-antoons/projet_webdev/wiki/RGPD---R%C3%A8glement-G%C3%A9n%C3%A9ral-europ%C3%A9en-sur-la-protection-des-donn%C3%A9es-personnelles)
