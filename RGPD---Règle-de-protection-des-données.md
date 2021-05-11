@@ -1,5 +1,4 @@
-LES PRINCIPAUX CHANGEMENTS LIÉS À CE NOUVEAU RÈGLEMENT
-Même si les principes de base de la réglementation initiale persistent, de nouveaux éléments font leur apparition :
+# LES PRINCIPAUX POINTS DU RÈGLEMENT    
 
 1. Une réglementation unique
 En plus de s’appliquer à tous les états membres de l’Union Européenne, la réglementation passe les frontières de l’Europe. Les entreprises établies en dehors de l’Union Européenne qui traitent des données relatives aux organisations et/ou aux résidents de celle-ci doivent également appliquer le RGPD.
@@ -7,23 +6,13 @@ En plus de s’appliquer à tous les états membres de l’Union Européenne, la
 2. L’individu reprend le contrôle de ses données personnelles
 Par le biais de cette réforme, les individus bénéficient de 3 droits majeurs sur leurs données personnelles :
 
-Le droit d’accéder à ses données
-Ainsi, chaque personne a le droit de savoir si ses données sont analysées, où elles le sont et pourquoi elles le sont (finalité poursuivie). De plus, le responsable du traitement est tenu de fournir une copie des données, gratuitement, dans un format électronique.
-
-Le droit à l’oubli
-Chaque personne peut exiger que ses données soient supprimées mais aussi, à ce qu’elles ne soient plus diffusées et traitées. Cette demande pouvant être justifiée par le simple fait que l’on retire son consentement ou encore que les données soient obsolètes ou non-pertinentes. Par exemple : La suppression d’un contenu, d’un commentaire ou d’un profil sur un site internet.
-
-Le droit à la portabilité des données
-Enfin, chaque individu peut demander à recevoir l’ensemble de ses données personnelles dans un format informatique lisible par tous afin de les transmettre à un autre responsable de traitement. Par exemple : Le transfert de données personnelles lors d’un changement de banque, de réseau social, d’opérateur téléphonique, de commerçant…
-
-Vous l’aurez compris, l’ensemble de ces droits ne doit pas être oublié dans le cadre de démarches marketing ou de toute relation commerciale.
+- Le droit d’accéder à ses données.
+- Le droit à l’oubli: Chaque personne peut exiger que ses données soient supprimées mais aussi, à ce qu’elles ne soient plus diffusées et traitées.
+- Le droit à la portabilité des données: Chaque individu peut demander à recevoir l’ensemble de ses données personnelles dans un format informatique lisible.
 
 3. Un niveau de sécurité renforcé
 La protection des données dès la conception
 Cette notion impose aux organisations de répondre à certaines exigences relatives à la protection des données personnelles et ce, dès la conception des produits, services et systèmes exploitant ces données.
-
-La sécurité par défaut
-Quant à cette notion, elle impose à toute organisation de disposer d’un système d’information sécurisé.
 
 4. Notification en cas de fuite de données
 L’autorité nationale de protection (en Belgique, l’Autorite de Protection des données – APD – auparavant dénommée “Commission de Protection de la Vie Privée”) doit être avertie en cas de fuite grave de données.
@@ -39,5 +28,7 @@ Toutes les entreprises ou organismes qui ne respectent pas les règles du RGPD s
 
 8. Le comité européen de la protection des données
 Création d’un comité européen. Celui-ci fait figure d’autorité dans tout ce qui concerne l’interprétation de la réglementation.
+
+
 
 source : https://www.retis.be/gdpr-explication/#:~:text=Le%20RGPD%20(en%20anglais%20GDPR,libre%20circulation%20de%20celles%2Dci.
