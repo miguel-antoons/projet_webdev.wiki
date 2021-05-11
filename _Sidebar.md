@@ -42,7 +42,7 @@
 * [US 5](https://github.com/Miguel-Antoons/projet_webdev/wiki/US-5-:-Critères-d’acceptation)
 
 **Sécurité**
-* [Sécurité]()
+* [Sécurité](https://github.com/miguel-antoons/projet_webdev/wiki/S%C3%A9curit%C3%A9)
 
 **Logiciels et versions**
 * [Logiciels-Versions](https://github.com/miguel-antoons/projet_webdev/wiki/Logiciels-et-versions-utilis%C3%A9es-pour-le-projet)
