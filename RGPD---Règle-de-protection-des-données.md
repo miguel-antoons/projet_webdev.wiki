@@ -33,10 +33,10 @@ Création d’un comité européen. Celui-ci fait figure d’autorité dans tout
 
 Comme toutes les réglementations, le GDPR engendre des pénalités en cas de non-respect. Ainsi, les entreprises peuvent se voir infliger différentes sanctions en fonction de l’infraction :
 
-Un simple avertissement si c’est la première fois ou que la faute est non-intentionnelle
-Des audits périodiques peuvent être réalisés au sein de l’entreprise afin de s’assurer que celle-ci continue de respecter la réglementation
-Une amende allant jusqu’à 10 000 000€ ou 2% du chiffre d’affaire annuel
-Une amende allant jusqu’à 20 000 000€ ou 4% du chiffre d’affaire annuel (le montant le plus élevé peut être retenu)
+Un simple avertissement si c’est la première fois ou que la faute est non-intentionnelle     
+Des audits périodiques peuvent être réalisés au sein de l’entreprise afin de s’assurer que celle-ci continue de respecter la réglementation    
+Une amende allant jusqu’à 10 000 000€ ou 2% du chiffre d’affaire annuel    
+Une amende allant jusqu’à 20 000 000€ ou 4% du chiffre d’affaire annuel (le montant le plus élevé peut être retenu)   
 
 ### SOURCES
 
