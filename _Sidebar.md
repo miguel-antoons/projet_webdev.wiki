@@ -43,3 +43,4 @@
 
 **RGPD**
 * [RGPD](https://github.com/miguel-antoons/projet_webdev/wiki/RGPD---R%C3%A8gle-de-protection-des-donn%C3%A9es)
+* [Solutions](https://github.com/miguel-antoons/projet_webdev/wiki/Solution-RGPD)
