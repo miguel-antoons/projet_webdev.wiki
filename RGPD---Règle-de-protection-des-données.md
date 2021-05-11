@@ -1,4 +1,4 @@
-# LES PRINCIPAUX POINTS DU RÈGLEMENT    
+###  LES PRINCIPAUX POINTS DU RÈGLEMENT    
 
 1. Une réglementation unique
 En plus de s’appliquer à tous les états membres de l’Union Européenne, la réglementation passe les frontières de l’Europe. Les entreprises établies en dehors de l’Union Européenne qui traitent des données relatives aux organisations et/ou aux résidents de celle-ci doivent également appliquer le RGPD.
@@ -29,6 +29,15 @@ Toutes les entreprises ou organismes qui ne respectent pas les règles du RGPD s
 8. Le comité européen de la protection des données
 Création d’un comité européen. Celui-ci fait figure d’autorité dans tout ce qui concerne l’interprétation de la réglementation.
 
+### RISQUES ENCOURUS
 
+Comme toutes les réglementations, le GDPR engendre des pénalités en cas de non-respect. Ainsi, les entreprises peuvent se voir infliger différentes sanctions en fonction de l’infraction :
 
-source : https://www.retis.be/gdpr-explication/#:~:text=Le%20RGPD%20(en%20anglais%20GDPR,libre%20circulation%20de%20celles%2Dci.
+Un simple avertissement si c’est la première fois ou que la faute est non-intentionnelle
+Des audits périodiques peuvent être réalisés au sein de l’entreprise afin de s’assurer que celle-ci continue de respecter la réglementation
+Une amende allant jusqu’à 10 000 000€ ou 2% du chiffre d’affaire annuel
+Une amende allant jusqu’à 20 000 000€ ou 4% du chiffre d’affaire annuel (le montant le plus élevé peut être retenu)
+
+### SOURCES
+
+- https://www.retis.be/gdpr-explication/#:~:text=Le%20RGPD%20(en%20anglais%20GDPR,libre%20circulation%20de%20celles%2Dci.
