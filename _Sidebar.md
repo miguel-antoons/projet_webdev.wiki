@@ -42,5 +42,5 @@
 * [US 5](https://github.com/Miguel-Antoons/projet_webdev/wiki/US-5-:-Critères-d’acceptation)
 
 **RGPD**
-* [RGPD](https://github.com/miguel-antoons/projet_webdev/wiki/RGPD---R%C3%A8gle-de-protection-des-donn%C3%A9es)
+* [RGPD](https://github.com/miguel-antoons/projet_webdev/wiki/RGPD---R%C3%A8glement-G%C3%A9n%C3%A9ral-europ%C3%A9en-sur-la-protection-des-donn%C3%A9es-personnelles)
 * [Solutions](https://github.com/miguel-antoons/projet_webdev/wiki/Solution-RGPD)
