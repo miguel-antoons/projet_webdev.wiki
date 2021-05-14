@@ -34,17 +34,20 @@ server {
     # on définit où enregistrer les logs de ce site
     error_log  /etc/nginx/error.log;
     access_log  /etc/nginx/access.log;
-
+    
+    # On indique où se trouve les fichier index.hml
     location / {
         limit_except GET HEAD PUT POST DELETE { deny all; }
         index index.html index.htm;
         try_files $uri /index.html;
     }
 
+    # Pour bloquer les agents utilisateurs automatique 
     if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
             return 403;
     }
 
+    # permet de diriger toutes les requêtes commençant par api vers le serveur Gunicorn 
     location /api {
         include proxy_params;
         proxy_pass http://localhost:5000;
@@ -57,7 +60,8 @@ server {
     location = /50x.html {
         root   /usr/share/nginx/html;
     }
-
+    
+    # certificat pour le hhtps
     listen 443 ssl; # managed by Certbot
     ssl_certificate /etc/letsencrypt/live/factevis.l2-2.ephec-ti.be/fullchain.pem; # managed by Certbot
     ssl_certificate_key /etc/letsencrypt/live/factevis.l2-2.ephec-ti.be/privkey.pem; # managed by Certbot
@@ -66,6 +70,7 @@ server {
 
 }
 
+# permet de rediriger les requêtes du port 80 vers le port 443
 server {
     if ($host = factevis.l2-2.ephec-ti.be) {
         return 301 https://$host$request_uri;
