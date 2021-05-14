@@ -24,3 +24,58 @@ Il est aussi l'un des serveurs web les plus populaire, qui permet de gérer un s
 
 source : (https://kinsta.com/fr/blog/nginx-vs-apache/) <br></br> (https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there) <br></br> 
 (https://drupal.stackexchange.com/questions/71610/nginx-vs-apache-are-there-any-actual-usage-comparisons-and-statistcs-out-there)(https://serverguy.com/comparison/apache-vs-nginx/)
+
+## configuration 
+<pre>
+server {
+    #server_name woodytoys.intern erp.woodytoys.intern;
+    root   /home/miguel/projet_webdev/react_code/build;
+    server_name  factevis.l2-2.ephec-ti.be;
+
+    # on définit où enregistrer les logs de ce site
+    error_log  /etc/nginx/error.log;
+    access_log  /etc/nginx/access.log;
+
+    location / {
+        limit_except GET HEAD PUT POST DELETE { deny all; }
+        index index.html index.htm;
+        try_files $uri /index.html;
+    }
+
+    if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
+            return 403;
+    }
+
+    location /api {
+        include proxy_params;
+        proxy_pass http://localhost:5000;
+    }
+
+    #error_page  404              /404.html;
+    # redirect server error pages to the static page /50x.html
+    #
+    error_page   500 502 503 504  /50x.html;
+    location = /50x.html {
+        root   /usr/share/nginx/html;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/factevis.l2-2.ephec-ti.be/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/factevis.l2-2.ephec-ti.be/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+
+server {
+    if ($host = factevis.l2-2.ephec-ti.be) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen       80;
+    server_name  factevis.l2-2.ephec-ti.be;
+    return 404; # managed by Certbot
+}
+
+</pre>
