@@ -28,7 +28,6 @@ source : (https://kinsta.com/fr/blog/nginx-vs-apache/) <br></br> (https://drupal
 ## configuration 
 <pre>
 server {
-    #server_name woodytoys.intern erp.woodytoys.intern;
     root   /home/miguel/projet_webdev/react_code/build;
     server_name  factevis.l2-2.ephec-ti.be;
 
