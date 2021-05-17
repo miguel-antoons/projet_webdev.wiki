@@ -45,6 +45,7 @@
 * [US 5](https://github.com/Miguel-Antoons/projet_webdev/wiki/US-5-:-Critères-d’acceptation)
 
 **NginX**
+* [Justification](https://github.com/miguel-antoons/projet_webdev/wiki/Choix-NginX)
 * [Sécurité](https://github.com/miguel-antoons/projet_webdev/wiki/S%C3%A9curit%C3%A9)
 
 **Logiciels et versions**
