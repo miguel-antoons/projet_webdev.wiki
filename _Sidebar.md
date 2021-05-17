@@ -45,6 +45,7 @@
 
 **NginX**
 * [Justification](https://github.com/miguel-antoons/projet_webdev/wiki/Choix-NginX)
+* [Configuration](https://github.com/miguel-antoons/projet_webdev/wiki/NginX-Configuration)
 * [Sécurité](https://github.com/miguel-antoons/projet_webdev/wiki/S%C3%A9curit%C3%A9)
 
 **Logiciels et versions**
