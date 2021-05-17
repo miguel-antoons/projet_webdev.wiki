@@ -6,7 +6,7 @@ Pour sécuriser la communication entre le serveur et le client, l'utilisation d'
 
 <pre>
 --générer le certificat SSL--
-certonly --webroot --webroot-path=/var/www/certbot --email your-email@domain.com --agree-tos --no-eff-email -d l2-2.ephec-ti.be -d b2b.l2-2.ephec-ti.be -d www.l2-2.ephec-ti.be
+certonly --webroot --webroot-path=/var/www/certbot --email your-email@domain.com --agree-tos --no-eff-email -d l2-2.ephec-ti.be -d factevis.l2-2.ephec-ti.be
 --renouvler le certificat--
 while :; do certbot renew; sleep 12h & wait $${!}; done;'
 </pre>
