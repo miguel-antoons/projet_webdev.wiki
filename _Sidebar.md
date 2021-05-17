@@ -12,6 +12,8 @@
 
 **Base de données**
 * [Schéma](https://github.com/Miguel-Antoons/projet_webdev/wiki/Sh%C3%A9ma-bdd)
+* [Connexions]()
+* [Sécurité]()
 
 **Equipe**
 * [Bonnes pratiques](https://github.com/Miguel-Antoons/projet_webdev/wiki/Bonnes-pratiques)
@@ -42,7 +44,7 @@
 * [US 4](https://github.com/Miguel-Antoons/projet_webdev/wiki/US---4-:-Critères-d’acceptation)
 * [US 5](https://github.com/Miguel-Antoons/projet_webdev/wiki/US-5-:-Critères-d’acceptation)
 
-**Sécurité**
+**NginX**
 * [Sécurité](https://github.com/miguel-antoons/projet_webdev/wiki/S%C3%A9curit%C3%A9)
 
 **Logiciels et versions**
