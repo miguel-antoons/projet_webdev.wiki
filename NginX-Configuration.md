@@ -1,18 +1,34 @@
 # Configuration NginX
 
+## Explications
+
+### nginx.conf
+
+C'est le fichier de configuration principal de NginX. C'est ici que les paramètres du serveur même vont être configurés et que les différents fichiers seront inclus (tels que le fichier default.conf)
+
+### default.conf
+
+C'est dans ce fichier qu'on retrouvera la configuration des différents sites. Dans notre cas on y retrouve 2 sites. D'abord le site https (port 443), qui est le site principal. C'est uniquement sur le site https que le serveur va envoyer une page et autoriser une communication avec le client. Ensuite on retrouve le site http (port 80), qui va simplement rédiriger les clients vers le site https (port 443) dans le cas ou le nom de domaine est juste. Dans le cas contraire, le site http (port 80) enverra simplement le code http "404 not found".
+
 ## Fichiers de Configuration
 
 ### nginx.conf
 
 ```nginx
 user  nginx;
+
+# le nombre de processus que le serveur utilisera
 worker_processes  auto;
 
+# le fichier de logs où seront envoyés les erreurs
 error_log  /var/log/nginx/error.log notice;
+
+# l'endroit de stockage de l'id du processus
 pid        /var/run/nginx.pid;
 
 
 events {
+    # nombre maximum de connexions simultanés par un processus
     worker_connections  1024;
 }
 
@@ -20,29 +36,39 @@ events {
 http {
     include       /etc/nginx/mime.types;
     default_type  application/octet-stream;
+
+    # évite l'exposition des données sur nginx (version, ...)
     server_tokens off;
 
     log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
                       '$status $body_bytes_sent "$http_referer" '
                       '"$http_user_agent" "$http_x_forwarded_for"';
 
+    # fichier de logs d'accès au site
     access_log  /var/log/nginx/access.log  main;
 
     sendfile        on;
     #tcp_nopush     on;
 
+    # longueur maximum d'une connection d'un client non-actif
     keepalive_timeout  65;
 
     #gzip  on;
 
+    # inclu le fichier qui contient les configurations des sites
     include /etc/nginx/conf.d/*.conf;
 
+    # configurations des différents tailles des buffers pour éviter par exemple des buffer overflow
     client_body_buffer_size 16k;
     client_header_buffer_size 1k;
     client_max_body_size 16M;
     large_client_header_buffers 2 1k;
 
+    # évite des attackes de clickjacking
     add_header X-Frame-Options "SAMEORIGIN";
+
+    # bloque les pages générés par du cross site scripting
+    # active la protection du corss site scripting
     add_header X-XSS-Protection "1; mode=block";
 }
 ```
