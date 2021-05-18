@@ -11,9 +11,8 @@ Ensuite utiliser la librairie :
 
 Pour utiliser une base de donnée MySQL sur flask nous devons utiliser Flask-MySQLdb qui fournit une connexion MySQL pour Flask.
 
-
-
 Nos informations de connexion vers la base de donnée sont stocké dans des variables d'environnement qui est accessible par chaque API.
+Chacun des fichiers contenant nos APi est relié à un fichier database.py qui offre l'initialisation d'une connexion avec la Base de Donnée.
 
 Les informations que nous utilisons : 
 
