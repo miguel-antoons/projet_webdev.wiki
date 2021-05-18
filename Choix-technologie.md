@@ -95,6 +95,6 @@ Pourquoi ne pas avoir utilisé flask pour la production ? :
 
 Flask utilise le serveur de développement de Werkzeug, et la documentation dit la même chose:
 
-    Le serveur de développement n'est pas destiné à être utilisé sur des systèmes de production. Il a été conçu spécialement à des fins de développement et fonctionne mal sous une charge élevée. Pour les configurations de déploiement, consultez les pages 
+Le serveur de développement n'est pas destiné à être utilisé sur des systèmes de production. Il a été conçu spécialement à des fins de développement et fonctionne mal sous une charge élevée. Pour les configurations de déploiement.
 
 
