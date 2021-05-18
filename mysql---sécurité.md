@@ -26,3 +26,22 @@ Pour empêcher que quelqu'un se connecte à la base de données depuis un hôte 
 ```mysql.cnf
 bind-address=127.0.0.1
 ```
+
+## SQL Injections
+
+Pour bloquer les attaques de type SQL Injection, nous utilisons des procédures parametrés lors des requêtes à la base de données. De cette façon, le texte mis dans un input d'un formulaire n'aura aucun effet non souhaité sur la procédure si ce n'est que la valeur d'un champ dans la base de données. Ci-dessous, un exemple.
+
+```python3
+arguments = (data[0], json.dumps(data[1]), data[2], )
+
+# sql procedure to update the row
+sql_procedure = """
+    UPDATE etiquettes
+    SET
+        CHANTIER = %s,
+        CODE_JSON =  %s
+    WHERE ID_ETIQUETTE = %s
+"""
+
+cursor.execute(sql_procedure, arguments)
+```
