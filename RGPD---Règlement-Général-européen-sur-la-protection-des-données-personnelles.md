@@ -40,5 +40,6 @@ Une amende allant jusqu’à 20 000 000€ ou 4% du chiffre d’affaire annuel (
 
 ### SOURCES
 
-- https://www.retis.be/gdpr-explication/#:~:text=Le%20RGPD%20(en%20anglais%20GDPR,libre%20circulation%20de%20celles%2Dci.
+- https://www.retis.be/gdpr-explication/#:~:text=Le%20RGPD%20(en%20anglais%20GDPR,libre%20circulation%20de%20celles%2Dci
 - https://www.cnil.fr/fr/cnil-direct/question/les-mesures-de-securite-cest-quoi
+- https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32016R0679
