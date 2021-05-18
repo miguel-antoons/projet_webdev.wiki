@@ -36,5 +36,7 @@ Les informations que nous utilisons :
 
 </table>
 
+Par défaut est si nous utilisons une base de donnée intégrer a flask dans notre cas nous utilisons une base de donnée externe Mysql
+
 
 
