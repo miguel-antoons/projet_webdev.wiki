@@ -51,6 +51,10 @@ Pour éviter des conséquences graves d'une attaque XSS, le serveur NginX va emp
 add_header X-XSS-Protection "1; mode=block";
 ```
 
+## Accès au VPS
+
+Pour sécuriser l'accès au VPS, plusieurs techniques ont été mises en place. Premièrement, on ne peut uniquement se connecter au VPS par moyen de SSH. Toutes les connections par mots de passes sont désactivés. Ensuite, tous les ports non-utilisés sont fermés. Enfin, la connexion directe au compte root a été désactivé ce qui veut dire qu'on a besoin d'un mot de passe pour y accéder.
+
 ## Tests de la sécurité
 Pour tester la sécurité de notre site, nous avons été sur différent site qui permettent de scanner et de trouver les menaces potentiels.
 1. https://sitecheck.sucuri.net/  
