@@ -32,7 +32,7 @@ Il est aussi du devoir du possesseur des données de redemander l'autorisation a
 
 ### 6) Les noms des personnes internes et externes qui ont accès aux données
 
-Luc Antoons en définitive. 
+Luc Antoons en définitive.     
 (Pour le moment les membres du groupe de développement Antoons Miguel, Ben-Tahri Merwane, Danlee Maxime et Lapraille Alexis)
 
 ### 7) Les mesures de protection techniques et organisationnelles
