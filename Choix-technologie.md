@@ -1,7 +1,6 @@
 # Backend
 Flask : 
 
-
 Pourquoi nous avons choisis FLASK:
 
 * C'est un petit Framework python très léger et nous avons grâce au premier semestre de meilleurs connaissance en python avec lequel nous somme a l'aise. De plus nous pouvons coupler flask avec d'autre librairies ce qui nous offre une plus grande liberté.
@@ -77,4 +76,19 @@ Vu que nous utilisons Flask et react nous allons utiliser celle qui est conseill
     └── setupTests.js  
 
 # Mise en place du backend 
-rien
+Pour le serveur Backend nous avons utilisé **Gunicorn**.
+
+Gunicorn, pour « Green Unicorn » (Licorne Verte), est un serveur web HTTP WSGI écrit en Python et disponible pour Unix. 
+
+Pourquoi Gunicorn ? : 
+
+- Configuration simple en Python
+- Configuration de multiples sous-processus
+
+Pourquoi ne pas avoir utilisé flask pour la production ? : 
+
+- Sa structure dans une gros project
+- la simplicité de Flask n'est pas nécessairement aussi précieuse du point de vue commercial.
+- La prise en charge de nombreuses bibliothèques peut être un inconvénient majeur de Flask.
+
+
