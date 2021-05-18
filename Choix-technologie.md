@@ -87,8 +87,14 @@ Pourquoi Gunicorn ? :
 
 Pourquoi ne pas avoir utilisé flask pour la production ? : 
 
-- Sa structure dans une gros project
-- la simplicité de Flask n'est pas nécessairement aussi précieuse du point de vue commercial.
-- La prise en charge de nombreuses bibliothèques peut être un inconvénient majeur de Flask.
+
+- Il ne traitera pas plus d'une demande à la fois par défaut.
+- Si vous laissez le mode débogage activé et qu'une erreur apparaît, cela ouvre un shell qui permet d'exécuter du code arbitraire sur votre serveur (pensez os.system('rm -rf /')).
+- Le serveur de développement ne s'adapte pas bien.
+
+
+Flask utilise le serveur de développement de Werkzeug, et la documentation dit la même chose:
+
+    Le serveur de développement n'est pas destiné à être utilisé sur des systèmes de production. Il a été conçu spécialement à des fins de développement et fonctionne mal sous une charge élevée. Pour les configurations de déploiement, consultez les pages 
 
 
