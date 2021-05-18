@@ -23,7 +23,7 @@ Tous les clients de l'entreprise.
 
 ### 4) Le lieu de stockage des données
 
-Dans les serveurs d'OVH à Strasbourg
+Dans les serveurs d'OVH à Strasbourg.
 
 ### 5) La durée de conservation de celle-ci
 
@@ -37,7 +37,4 @@ Luc Antoons en définitive.
 
 ### 7) Les mesures de protection techniques et organisationnelles
 
-* SQLi
-* Requêtes serveur restreintes
-* Serveur token anonymisé
-(pour plus de détail, voir la page du wiki dédié)
+Accès restreint via permissions, un compte administrateur a toutes les permission et ce compte est protégé par un mot de passe.
