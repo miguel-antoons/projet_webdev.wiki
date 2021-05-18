@@ -61,6 +61,17 @@ Les résultats des tests sont classés dans les groupes suivants:
   
 ![upGuard scan](images/upGuard.PNG)
 
+# Tester l'accessibilité du site  
+1. https://validator.w3.org/checklink  
+L’outil vérifie la validité des liens sur nos pages et relève ceux qui sont brisés. 
+  
+![w3 checklink scan](images/w3.PNG)
+
+2. https://ready.mobi/  
+Sur une échelle de 0 à 5, mobiReady vous révèle l’adaptabilité de vos pages aux appareils mobiles. Encore mieux, l’outil vous suggère des solutions pour améliorer votre score en cas de mauvaise note.  
+
+![ready-mobi scan](images/ready-mobi.PNG)
+
 # Sources
 * https://www.linuxtechi.com/harden-secure-nginx-web-server-linux/
 * https://www.howtoforge.com/tips-and-tricks-to-secure-your-nginx-web-server/#prevent-information-disclosure
