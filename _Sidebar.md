@@ -11,7 +11,7 @@
 
 **Base de données**
 * [Schéma](https://github.com/Miguel-Antoons/projet_webdev/wiki/Sh%C3%A9ma-bdd)
-* [Connexions]()
+* [Connexions](https://github.com/Miguel-Antoons/projet_webdev/wiki/connexion-BDD)
 * [Sécurité]()
 
 **Equipe**
