@@ -1,4 +1,6 @@
-# HTTPS
+# Sécurité NginX
+
+## HTTPS
 
 Pour sécuriser la communication entre le serveur et le client, l'utilisation d'HTTPS est indispensable. Pour ça, il faut que le port écoute uniquement sur le port 443 et non plus sur le port 80. Ensuite, à l'aide de Certbot et d'un certificat venant de "Let's Encypt" il faut générer et renouveler régulièrement le certificat SSL. Dans la configuration de NginX on s'assure qu'on utilise bien le port 443 et on spécifie ou trouver les fichier pour la certification et le chiffrement SSL. Enfin, on spécifie quels version de SSL/TLS utiliser.  
   
@@ -12,7 +14,7 @@ include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
 ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
 ```
 
-### Interdire l'accès au site pour des non-humains
+## Interdire l'accès au site pour des non-humains
 
 Pour bloquer les attaques de déni de service distribué, l'accès au site par des entités non humaines sera interdit. Ceci sera fait grâce au fichier de configuration de bind. Ce dernier reverra le code "403 - Forbidden" au client qui (non-humain) qui essaye d'accéder au site.
 
@@ -22,7 +24,34 @@ if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
 }
 ```
 
-# Tests de la sécurité
+## Buffers
+
+Pour éviter que les attackes qui exploitent les buffer overflow occurent, nous avons fixés la valeur des buffers NginX.
+
+```nginx
+client_body_buffer_size 16k;
+client_header_buffer_size 1k;
+client_max_body_size 16M;
+large_client_header_buffers 2 1k;
+```
+
+## Attaques ClickJacking
+
+Pour éviter les attaques par du ClickJacking, une ligne de configuration dans NginX fait en sorte de ne pas autoriser des pages externes sur le site.
+
+```nginx
+add_header X-Frame-Options "SAMEORIGIN";
+```
+
+## Attackes XSS
+
+Pour éviter des conséquences graves d'une attaque XSS, le serveur NginX va empêcher d'afficher les pages si une attaque de tel sorte a été détecté.
+
+```nginx
+add_header X-XSS-Protection "1; mode=block";
+```
+
+## Tests de la sécurité
 Pour tester la sécurité de notre site, nous avons été sur différent site qui permettent de scanner et de trouver les menaces potentiels.
 1. https://sitecheck.sucuri.net/  
 Permet de vérifier les risques de sécurité sur notre site grâce à différents tests.  
