@@ -38,6 +38,10 @@ mysql> FLUSH PRIVILEGES;
 </pre>
 
 
+# Tests de la sécurité
+
+
+
 # Sources
 * https://www.linuxtechi.com/harden-secure-nginx-web-server-linux/
 * https://www.howtoforge.com/tips-and-tricks-to-secure-your-nginx-web-server/#prevent-information-disclosure
