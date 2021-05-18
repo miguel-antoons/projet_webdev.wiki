@@ -1,42 +1,26 @@
 # HTTPS
-Pour sécuriser la communication entre le serveur et le client, l'utilisation d'HTTPS est indispensable. Pour ça, il faut que le port écoute uniquement sur le port 443 et non plus sur le port 80. Ensuite, à l'aide de Certbot et d'un certificat venant de "Let's Encypt" il faut générer et renouveler régulièrement le certificat SSL. Dans la configuration de NginX on s'assure qu'on utilise bien le port 443 et on spécifie ou trouver les fichier pour la certification et le chiffrement SSL. Enfin, on spécifie quels version de SSL/TLS utiliser.
-<br><br>
+
+Pour sécuriser la communication entre le serveur et le client, l'utilisation d'HTTPS est indispensable. Pour ça, il faut que le port écoute uniquement sur le port 443 et non plus sur le port 80. Ensuite, à l'aide de Certbot et d'un certificat venant de "Let's Encypt" il faut générer et renouveler régulièrement le certificat SSL. Dans la configuration de NginX on s'assure qu'on utilise bien le port 443 et on spécifie ou trouver les fichier pour la certification et le chiffrement SSL. Enfin, on spécifie quels version de SSL/TLS utiliser.  
+  
 **Configuration**  
   
-
-<pre>
---générer le certificat SSL--
-certonly --webroot --webroot-path=/var/www/certbot --email your-email@domain.com --agree-tos --no-eff-email -d l2-2.ephec-ti.be -d factevis.l2-2.ephec-ti.be
---renouvler le certificat--
-while :; do certbot renew; sleep 12h & wait $${!}; done;'
-</pre>
-Ensuite, dans le fichier de configuration NginX
-<pre>
-listen       443 ssl http2;
-
-ssl_protocols TLSv1.2  TLSv1.3 ;
-ssl_certificate /etc/nginx/ssl/live/l2-2.ephec-ti.be/fullchain.pem;
-ssl_certificate_key /etc/nginx/ssl/live/l2-2.ephec-ti.be/privkey.pem;
-</pre>
+```nginx
+listen 443 ssl; # managed by Certbot
+ssl_certificate /etc/letsencrypt/live/factevis.l2-2.ephec-ti.be/fullchain.pem; # managed by Certbot
+ssl_certificate_key /etc/letsencrypt/live/factevis.l2-2.ephec-ti.be/privkey.pem; # managed by Certbot
+include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+```
 
 ### Interdire l'accès au site pour des non-humains
+
 Pour bloquer les attaques de déni de service distribué, l'accès au site par des entités non humaines sera interdit. Ceci sera fait grâce au fichier de configuration de bind. Ce dernier reverra le code "403 - Forbidden" au client qui (non-humain) qui essaye d'accéder au site.
-<pre>
+
+```nginx
 if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
      return 403;
 }
-</pre>
-
-# Utilisateur spécifique pour le serveur web
-Pour augmenter la sécurité au niveau de la base de données, le serveur web disposera uniquement des droits dont il a besoin. Ces droits seront limités à uniquement la ou les bases de données dont il a besoin ainsi que les action qu'il a besoin de faire.  
-  
-Pour ce faire, il faut d'abord créer un utilisateur avec MySQL spécifiquement pour le site web
-<pre>
-mysql> CREATE USER 'factevis'@'localhost' IDENTIFIED BY '<password>';
-mysql> GRANT SELECT,INSERT,UPDATE ON example_database.* TO 'factevis'@'localhost';
-mysql> FLUSH PRIVILEGES;
-</pre>
-
+```
 
 # Tests de la sécurité
 Pour tester la sécurité de notre site, nous avons été sur différent site qui permettent de scanner et de trouver les menaces potentiels.
