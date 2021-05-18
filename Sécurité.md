@@ -46,7 +46,7 @@ Permet de vérifier les risques de sécurité sur notre site grâce à différen
 
 2. https://www.ssllabs.com/ssltest/
 Permet de vérifier les certificats , la configuration SSL TSL, ...
-![qualys scan](images/qualys.png)
+![qualys scan](images/qualys.PNG)
 3. https://webscan.upguard.com/
 Les résultats des tests sont classés dans les groupes suivants:  
 * Risques liés au site Web
