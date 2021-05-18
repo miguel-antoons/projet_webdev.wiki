@@ -19,7 +19,15 @@ ssl_certificate /etc/nginx/ssl/live/l2-2.ephec-ti.be/fullchain.pem;
 ssl_certificate_key /etc/nginx/ssl/live/l2-2.ephec-ti.be/privkey.pem;
 </pre>
 
-### Utilisateur spécifique pour le serveur web
+### Interdire l'accès au site pour des non-humains
+Pour bloquer les attaques de déni de service distribué, l'accès au site par des entités non humaines sera interdit. Ceci sera fait grâce au fichier de configuration de bind. Ce dernier reverra le code "403 - Forbidden" au client qui (non-humain) qui essaye d'accéder au site.
+<pre>
+if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
+     return 403;
+}
+</pre>
+
+# Utilisateur spécifique pour le serveur web
 Pour augmenter la sécurité au niveau de la base de données, le serveur web disposera uniquement des droits dont il a besoin. Ces droits seront limités à uniquement la ou les bases de données dont il a besoin ainsi que les action qu'il a besoin de faire.  
   
 Pour ce faire, il faut d'abord créer un utilisateur avec MySQL spécifiquement pour le site web
@@ -29,13 +37,6 @@ mysql> GRANT SELECT,INSERT,UPDATE ON example_database.* TO 'factevis'@'localhost
 mysql> FLUSH PRIVILEGES;
 </pre>
 
-### Interdire l'accès au site pour des non-humains
-Pour bloquer les attaques de déni de service distribué, l'accès au site par des entités non humaines sera interdit. Ceci sera fait grâce au fichier de configuration de bind. Ce dernier reverra le code "403 - Forbidden" au client qui (non-humain) qui essaye d'accéder au site.
-<pre>
-if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
-     return 403;
-}
-</pre>
 
 # Sources
 * https://www.linuxtechi.com/harden-secure-nginx-web-server-linux/
@@ -46,7 +47,7 @@ if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
 ## Sources Importantes pour le HTTPS
 * https://pentacent.medium.com/nginx-and-lets-encrypt-with-docker-in-less-than-5-minutes-b4b8a60d3a71
 * https://www.cloudbooklet.com/how-to-install-nginx-and-lets-encrypt-with-docker-ubuntu-20-04/  
-  
+
 
 Utiliser la combination des sources pour générer le certificat ssl et activer HTTPS sur nginX.  
 
