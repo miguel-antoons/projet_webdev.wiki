@@ -10,5 +10,7 @@
 * https://getbootstrap.com/docs/4.0/components/forms/ <br>Pour avoir de l’aide avec Bootstrap,<br>
 * https://flask.palletsprojects.com/en/1.1.x/tutorial/index.html <br>Pour apprendre à utiliser Flask,<br>
 * https://www.w3schools.com/ <br>Pour les rappels d’HTML, CSS, SQL et même React.<br>
+* https://stackoverflow.com/questions/12269537/is-the-server-bundled-with-flask-safe-to-use-in-production  
+Pour comparer Werkzeug et Gunicorn
 <br><br>
 **Malheureusement pas tous les liens ont été retenus et il y a donc une partie qui manque**
