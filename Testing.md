@@ -25,11 +25,8 @@ Nous avons effectué des tests unitaires à l'aide de la librairie [Pytest](http
 Exemple : 
 
 - Test [l'API de factures](https://github.com/miguel-antoons/projet_webdev/blob/main/flask/tests/test_facture.py)
-- Test [Base de données](https://github.com/miguel-antoons/projet_webdev/blob/main/flask/conftest.py)
-
-
-
-
-Pytest API,BDD
+- Test [Base de données](https://github.com/miguel-antoons/projet_webdev/blob/main/flask/conftest.py) 
 
 # Test End-to-End
+
+Nous avons effectué des tests End-To-End à l'aide de [Selenium](https://www.selenium.dev/documentation/fr/introduction/on_test_automation/)` , nous avons utilisé l'extension WEB [Selenium WebDriver](https://www.selenium.dev/documentation/fr/getting_started_with_webdriver/) qui permet l'automatisation des tests sur un navigateur.
