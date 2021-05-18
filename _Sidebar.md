@@ -43,8 +43,8 @@
 * [US 4](https://github.com/Miguel-Antoons/projet_webdev/wiki/US---4-:-Critères-d’acceptation)
 * [US 5](https://github.com/Miguel-Antoons/projet_webdev/wiki/US-5-:-Critères-d’acceptation)
 
-**Test**
-
+**TEST**
+* [Testing](https://github.com/miguel-antoons/projet_webdev/wiki/Testing)
 
 **NginX**
 * [Justification](https://github.com/miguel-antoons/projet_webdev/wiki/Choix-NginX)
