@@ -42,10 +42,11 @@ mysql> FLUSH PRIVILEGES;
 Pour tester la sécurité de notre site, nous avons été sur différent site qui permettent de scanner et de trouver les menaces potentiels.
 1. https://sitecheck.sucuri.net/
 Permet de vérifier les risques de sécurité sur notre site grâce à différents tests.
-![sucuri scan]([images/sucuri.png])
+![sucuri scan](images/sucuri.png)
+
 2. https://www.ssllabs.com/ssltest/
 Permet de vérifier les certificats , la configuration SSL TSL, ...
-[[images/qualys.png]](qualys scan)
+[images/qualys.png](qualys scan)
 3. https://webscan.upguard.com/
 Les résultats des tests sont classés dans les groupes suivants:  
 * Risques liés au site Web
@@ -54,7 +55,7 @@ Les résultats des tests sont classés dans les groupes suivants:
 * Phishing et logiciels malveillants  
 * Protection de la marque  
 * Bon pour obtenir une posture de sécurité rapide de votre site Web.
-![upGuard scan]([images/upGuard.png])
+![upGuard scan](images/upGuard.png)
 
 # Sources
 * https://www.linuxtechi.com/harden-secure-nginx-web-server-linux/
