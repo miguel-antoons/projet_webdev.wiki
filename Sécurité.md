@@ -42,7 +42,7 @@ mysql> FLUSH PRIVILEGES;
 Pour tester la sécurité de notre site, nous avons été sur différent site qui permettent de scanner et de trouver les menaces potentiels.
 1. https://sitecheck.sucuri.net/
 Permet de vérifier les risques de sécurité sur notre site grâce à différents tests.
-[[images/sucuri.png]]
+[[images/sucuri.PNG]]
 
 2. https://www.ssllabs.com/ssltest/
 Permet de vérifier les certificats , la configuration SSL TSL, ...
