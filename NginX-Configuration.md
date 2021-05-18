@@ -76,8 +76,9 @@ http {
 ### default.conf
 
 ```nginx
+# serveur https qui tourne sur le port 443
 server {
-    #server_name woodytoys.intern erp.woodytoys.intern;
+    # le dossier où NginX va chercher les pages à afficher
     root   /home/miguel/projet_webdev/react_code/build;
     server_name  factevis.l2-2.ephec-ti.be;
 
@@ -85,16 +86,22 @@ server {
     error_log  /etc/nginx/error.log;
     access_log  /etc/nginx/access.log;
 
+    # que faire quand on fait une requête à la racine de la page
     location / {
+        # on limite les requêtes http autorisés
 	limit_except GET HEAD PUT POST DELETE { deny all; }
         index index.html index.htm;
+
+        # directive qui évite la page 404 au rechargment du site (vu que c'est une singles page app)
 	try_files $uri /index.html;
     }
 
+    # bloqie les agents utilisateurs automatisés
     if ($http_user_agent ~* LWP::Simple|BBBike|wget) {
             return 403;
     }
 
+    # toutes les requêts qui commencent par /api seront envoyés au serveur local gunicorn
     location /api {
         include proxy_params;
         proxy_pass http://localhost:5000;
@@ -108,6 +115,7 @@ server {
         root   /usr/share/nginx/html;
     }
     
+    # différents paramètres pour le https
     listen 443 ssl; # managed by Certbot
     ssl_certificate /etc/letsencrypt/live/factevis.l2-2.ephec-ti.be/fullchain.pem; # managed by Certbot
     ssl_certificate_key /etc/letsencrypt/live/factevis.l2-2.ephec-ti.be/privkey.pem; # managed by Certbot
@@ -116,7 +124,9 @@ server {
 
 }
 
+# serveur http qui écoute sur le port 80
 server {
+    # si le nom du serveur est correcte, on rédirige le client vers le site https
     if ($host = factevis.l2-2.ephec-ti.be) {
         return 301 https://$host$request_uri;
     } # managed by Certbot
