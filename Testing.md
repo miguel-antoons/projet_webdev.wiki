@@ -30,3 +30,10 @@ Exemple :
 # Test End-to-End
 
 Nous avons effectué des tests End-To-End à l'aide de [Selenium](https://www.selenium.dev/documentation/fr/introduction/on_test_automation/)` , nous avons utilisé l'extension WEB [Selenium WebDriver](https://www.selenium.dev/documentation/fr/getting_started_with_webdriver/) qui permet l'automatisation des tests sur un navigateur.
+
+# Test Automatiser
+
+Avec l'aide de  Github Actions est une solution d’intégration continue et déploiement automatisé (CI/CD). C’est une extension de Github.
+
+Voici l'actions qui a été exécuter : [Action](https://github.com/miguel-antoons/projet_webdev/blob/main/.github/workflows/python_tests.yml)
+
