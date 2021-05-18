@@ -12,7 +12,7 @@
 **Base de données**
 * [Schéma](https://github.com/Miguel-Antoons/projet_webdev/wiki/Sh%C3%A9ma-bdd)
 * [Connexions](https://github.com/Miguel-Antoons/projet_webdev/wiki/connexion-BDD)
-* [Sécurité]()
+* [Sécurité](https://github.com/miguel-antoons/projet_webdev/wiki/mysql---s%C3%A9curit%C3%A9)
 
 **Equipe**
 * [Bonnes pratiques](https://github.com/Miguel-Antoons/projet_webdev/wiki/Bonnes-pratiques)
