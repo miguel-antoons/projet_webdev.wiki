@@ -11,7 +11,6 @@ Exemple :
 
  def test2_get_filter1(self):
         response = set_arguments('')
-
         assert response == ("1999-01-01", "%Y-%m-%d", 1, 999999999, )
 
 
