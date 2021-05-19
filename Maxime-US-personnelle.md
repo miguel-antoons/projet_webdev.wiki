@@ -6,17 +6,16 @@ Le but sera de remplir un formulaire:
 - ID
 - Libellé (Fr)
 - Libellé (NL)
+- Catégorie (indiquer si c'est un ensemble de matériel)
 - Prix 1
 - Prix 2
 - Prix 3
 
-Ensuite cliquer sur un bouton ajouter qui rajoute l'article dans la base de données, si l'article s'y trouve déjà un pop up nous l'indiquera ainsi qu'un champ qui montrera les détails de l'article existant et si oui ou non nous voulons le remplacer.
- 
-### 2. Supprimer un article
+Ensuite cliquer sur un bouton ajouter qui rajoute l'article dans la base de données, si l'article s'y trouve déjà un put sera utilisé pour modifier l'article existant.
+
 Un autre bouton "supprimer" se trouvera à côté du bouton "ajouter". L'utilisateur devra remplir le même formulaire que le formulaire d'ajout.
 
 ### 3. Tableau des articles
-Dans un premier temps un tableau brut avec tous les articles se trouvera à gauche du formulaire. (Get base de données)
-
+Un tableau avec tous les articles sera créé dans une page qui se trouve avant la page ajout. Cette page sera constituée du tableau globale et de fonction qui permet de trier par nom et une barre de recherche.
 
 
