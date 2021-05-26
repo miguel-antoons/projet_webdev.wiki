@@ -1,4 +1,4 @@
-Développement :
+## Développement :
 ### 1. Les scripts pour créer la base de données
 ### 2. Page articles
 * Rajouter un article
