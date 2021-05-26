@@ -60,8 +60,8 @@
 * [Solutions](https://github.com/miguel-antoons/projet_webdev/wiki/Solution-RGPD)
 * [Le registre des traitements](https://github.com/miguel-antoons/projet_webdev/wiki/Registre-des-traitements)
 
-**Résumé personelles**
-* [Alexis]
-* [Maxime]
-* [Merwane]
-* [Miguel]
+**Résumé personnel**
+* [Alexis](https://github.com/Miguel-Antoons/projet_webdev/wiki/Alexis-Résumé-personnel)
+* [Maxime](https://github.com/Miguel-Antoons/projet_webdev/wiki/Maxime-Résumé-personnel)
+* [Merwane](https://github.com/Miguel-Antoons/projet_webdev/wiki/Merwane-Résumé-personnel)
+* [Miguel](https://github.com/Miguel-Antoons/projet_webdev/wiki/Miguel-Résumé-personnel)
