@@ -59,3 +59,9 @@
 * [RGPD](https://github.com/miguel-antoons/projet_webdev/wiki/RGPD---R%C3%A8glement-G%C3%A9n%C3%A9ral-europ%C3%A9en-sur-la-protection-des-donn%C3%A9es-personnelles)
 * [Solutions](https://github.com/miguel-antoons/projet_webdev/wiki/Solution-RGPD)
 * [Le registre des traitements](https://github.com/miguel-antoons/projet_webdev/wiki/Registre-des-traitements)
+
+**Résumé personelles**
+* [Alexis]
+* [Maxime]
+* [Merwane]
+* [Miguel]
