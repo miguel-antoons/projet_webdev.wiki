@@ -65,6 +65,6 @@
 
 **Résumé personnel**
 * [Alexis](https://github.com/Miguel-Antoons/projet_webdev/wiki/Alexis-Résumé-personnel)
-* [Maxime](https://github.com/Miguel-Antoons/projet_webdev/wiki/Maxime-Résumé-personnel)
+* [Maxime](https://github.com/miguel-antoons/projet_webdev/wiki/r%C3%A9sum%C3%A9-personnel-maxime)
 * [Merwane](https://github.com/Miguel-Antoons/projet_webdev/wiki/Merwane-Résumé-personnel)
 * [Miguel](https://github.com/Miguel-Antoons/projet_webdev/wiki/Miguel-Résumé-personnel)
