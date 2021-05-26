@@ -16,5 +16,5 @@
 
 ## Conclusion :      
 Projet super intéressant, on nous plonge directement dans le monde concret du travail. _(Échéances, suivi régulier, travaille en groupe, répartition des tâches, …)_     
-Ça ma permit de découvrir plein de nouvelles technologies et de vraiment bien comprendre le fonctionnement d’un logiciel web professionnel de à z.           
-J’ai aussi eu la chance d’avoir une équipe de qualité remplie de personnes efficaces et sympathiques.`
+Ça m'a permis de découvrir plein de nouvelles technologies et de vraiment bien comprendre le fonctionnement d’un logiciel web professionnel de à z.           
+J’ai aussi eu la chance d’avoir une équipe de qualité remplie de personnes efficaces et sympathiques.
