@@ -18,4 +18,4 @@ La barre de navigation a vite été réalisée car c’est une barre Bootstrap.
 Différents tests unitaires ont été effectués sur l’apis de la page facture et devis, ainsi que des tests end to end avec l’extension Chrome Selenium IDE.  
   
 ### Conclusion 
-En conclusion, ce projet m’a permis de découvrir des nouvelles technologies, des nouvelles façons de créer une page web. Et m’a surtout appris à mieux utiliser GitHub et travailler en groupe. Le site web n’est pas totalement terminé, mais vu l’entente du groupes, nous allons surement continuer pendant les vacances.
+En conclusion, ce projet m’a permis de découvrir des nouvelles technologies, des nouvelles façons de créer une page web. Et m’a surtout appris à mieux utiliser GitHub et travailler en groupe. Le site web n’est pas totalement terminé, mais vu l’entente du groupe, nous allons surement continuer pendant les vacances.
